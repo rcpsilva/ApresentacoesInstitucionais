@@ -1,0 +1,303 @@
+\documentclass[aspectratio=169]{beamer}
+
+% ------------------------------------------------
+% Pacotes
+% ------------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multicol}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{ragged2e}
+\usepackage{fontawesome5}
+
+% ------------------------------------------------
+% Cores institucionais (inspiradas na UFOP)
+% ------------------------------------------------
+\definecolor{ufopbordo}{RGB}{120,30,46}
+\definecolor{ufopdourado}{RGB}{180,140,60}
+\definecolor{ufopcinza}{RGB}{90,90,90}
+\definecolor{ufopclaro}{RGB}{245,245,245}
+
+% ------------------------------------------------
+% Tema
+% ------------------------------------------------
+\usetheme{Madrid}
+\usecolortheme{default}
+
+\setbeamercolor{structure}{fg=ufopbordo}
+\setbeamercolor{frametitle}{fg=white,bg=ufopbordo}
+\setbeamercolor{title}{fg=white,bg=ufopbordo}
+\setbeamercolor{block title}{fg=white,bg=ufopbordo}
+\setbeamercolor{block body}{bg=ufopclaro, fg=black}
+\setbeamercolor{section in toc}{fg=ufopbordo}
+\setbeamercolor{normal text}{fg=black,bg=white}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{items}[circle]
+
+% ------------------------------------------------
+% Rodapé
+% ------------------------------------------------
+\setbeamertemplate{footline}{
+    \leavevmode
+    \hbox{
+        \begin{beamercolorbox}[wd=.78\paperwidth,ht=2.6ex,dp=1.2ex,leftskip=0.4cm]{author in head/foot}
+            \color{ufopcinza}\small Universidade Federal de Ouro Preto
+        \end{beamercolorbox}
+        \begin{beamercolorbox}[wd=.22\paperwidth,ht=2.6ex,dp=1.2ex,rightskip=0.4cm plus1fil]{date in head/foot}
+            \color{ufopcinza}\small \insertframenumber/\inserttotalframenumber
+        \end{beamercolorbox}
+    }
+}
+
+% ------------------------------------------------
+% Comandos auxiliares
+% ------------------------------------------------
+\newcommand{\highlight}[1]{\textcolor{ufopbordo}{\textbf{#1}}}
+\newcommand{\gold}[1]{\textcolor{ufopdourado}{\textbf{#1}}}
+
+% ------------------------------------------------
+% Dados da apresentação
+% ------------------------------------------------
+\title{\textbf{Universidade Federal de Ouro Preto}}
+\subtitle{Apresentação Institucional}
+\author{Nome do apresentador}
+\institute{Universidade Federal de Ouro Preto}
+\date{\today}
+
+% ------------------------------------------------
+% Slide de seção
+% ------------------------------------------------
+\AtBeginSection[]{
+\begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+        \fill[ufopbordo] (current page.south west) rectangle (current page.north east);
+        \draw[ufopdourado, line width=2pt] 
+            ([xshift=1cm,yshift=1cm]current page.south west) rectangle
+            ([xshift=-1cm,yshift=-1cm]current page.north east);
+    \end{tikzpicture}
+    \vfill
+    \centering
+    {\color{white}\fontsize{22}{24}\selectfont\bfseries \insertsection}
+    \vspace{0.4cm}
+    
+    {\color{ufopdourado}\rule{0.35\paperwidth}{1.2pt}}
+    \vfill
+\end{frame}
+}
+
+\begin{document}
+
+% ------------------------------------------------
+% Capa
+% ------------------------------------------------
+\begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+        \fill[ufopbordo] (current page.south west) rectangle (current page.north east);
+        \fill[ufopdourado, opacity=0.12] 
+            ([xshift=-1cm]current page.south east) circle (4cm);
+        \fill[white, opacity=0.05] 
+            ([xshift=1cm,yshift=-1cm]current page.north west) circle (3cm);
+    \end{tikzpicture}
+
+    \vspace{0.8cm}
+    \begin{center}
+        % Substitua pelo arquivo do brasão/logo, se desejar
+        
+        \vspace{0.6cm}
+        {\color{white}\fontsize{24}{28}\selectfont\bfseries Inteligência Artificial para Políticas Públicas}
+        
+        \vspace{0.3cm}
+        {\color{ufopdourado}\Large Aplicações de IA na gestão pública e no atendimento ao cidadão}
+        
+        \vspace{1.0cm}
+        \textbf{\color{white}\large Rodrigo César Pedrosa Silva, Ph.D.}
+        
+        \vspace{0.2cm}
+        {\color{white!85}\normalsize Coodernador do Bacharelado em IA}
+        
+        \vspace{0.2cm}
+        \textbf{\color{white!85}\normalsize Universidade Federal de Ouro Preto (UFOP)}
+        
+        \vfill
+        {\color{white!80}\small Ouro Preto, Minas Gerais \quad $\bullet$ \quad \today}
+    \end{center}
+\end{frame}
+
+% ------------------------------------------------
+\section{Sobre a UFOP}
+
+\begin{frame}{UFOP: História e Panorama Atual}
+
+\begin{columns}[T]
+
+% ----------------------------------
+\begin{column}{0.6\textwidth}
+\textbf{\textcolor{ufopbordo}{História}}
+
+\begin{itemize}
+    \item Fundada em \textbf{1969} a partir da união da \highlight{Escola de Farmácia (1839)} e da \highlight{Escola de Minas (1876)}.
+    
+    \item Expansão ao longo das décadas com criação de institutos e cursos em:
+    \begin{itemize}
+        \item Ciências Exatas, Humanas e Sociais
+        \item Artes, Filosofia e Cultura
+        \item Engenharias e Saúde
+    \end{itemize}
+    
+    \item Consolidação multicampi:
+    \begin{itemize}
+        \item \textbf{Ouro Preto}
+        \item \textbf{Mariana}
+        \item \textbf{João Monlevade}
+        \item \textbf{Ipatinga}*
+    \end{itemize}
+    
+\end{itemize}
+
+
+
+\end{column}
+
+% ----------------------------------
+\begin{column}{0.38\textwidth}
+
+\textbf{\textcolor{ufopbordo}{Números Atuais}}
+
+
+\begin{block}{Graduação}
+\begin{itemize}
+    \item 61 cursos (57 presencial, 4 EAD)
+    \item 11.772 estudantes
+\end{itemize}
+\end{block}
+
+\begin{block}{Pós-graduação}
+\begin{itemize}
+    \item 28 mestrados acadêmicos
+    \item 7 mestrados profissionais
+    \item 18 doutorados
+\end{itemize}
+\end{block}
+
+\begin{block}{Corpo Docente}
+\begin{itemize}
+    \item 935 docentes
+\end{itemize}
+\end{block}
+
+\end{column}
+
+\end{columns}
+
+\end{frame}
+% ------------------------------------------------
+
+% ------------------------------------------------
+\begin{frame}{Iniciativas de Inovação}
+
+\begin{columns}[T]
+
+% ----------------------------------
+\begin{column}{0.58\textwidth}
+
+\begin{itemize}
+    \item Incubação e empreendedorismo via \highlight{Incultec}
+    
+    \begin{itemize}
+        \item \highlight{Compete Minas}
+        \item Spectrum Biotecnologia (\url{https://spectrumbiotec.com.br/}) - Medicina de Precisão Relacionada ao Autismo
+        \item Épsilon Automação (\url{https://www.epsilon.ind.br/}) - Soluções Inteligentes para o Agronegócio e Setor industrial
+    \end{itemize} 
+    \vspace{0.5cm}
+    \item Embrapii - Mineração Sustentável
+        \includegraphics[width=0.4\textwidth]{EMBRAPII_Logo.png}
+\end{itemize}
+
+\vspace{0.3cm}
+
+\end{column}
+
+\begin{column}{0.38\textwidth}
+\centering
+\begin{tabular}{c}
+    \includegraphics[width=0.55\textwidth]{logo_proppi.png}\\
+    \includegraphics[width=0.55\textwidth]{logo_nite3.png}\\
+     \  \\
+    \includegraphics[width=0.55\textwidth]{logomarca_incultec.png}\\
+\end{tabular}
+
+\end{column}
+
+\end{columns}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Pesquisa Aplicada}
+
+\begin{columns}[T]
+
+% ----------------------------------
+\begin{column}{0.58\textwidth}
+
+\begin{itemize}
+    \item Incubação e empreendedorismo via \highlight{Incultec}
+    
+    \begin{itemize}
+        \item
+    \end{itemize}
+\end{itemize}
+
+\vspace{0.3cm}
+
+\end{column}
+
+\begin{column}{0.38\textwidth}
+\centering
+\begin{tabular}{c}
+    \includegraphics[width=0.55\textwidth]{logo_proppi.png}\\
+    \includegraphics[width=0.55\textwidth]{logo_nite3.png}\\
+     \  \\
+    \includegraphics[width=0.55\textwidth]{logomarca_incultec.png}\\
+\end{tabular}
+
+\end{column}
+
+\end{columns}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}[plain]
+\begin{block}{Contato}
+\begin{itemize}
+    \item Site institucional: \texttt{www.ufop.br}
+    \item Unidade / departamento / programa
+    \item E-mail do apresentador
+\end{itemize}
+\end{block}
+\centering
+\includegraphics[width=0.5\textwidth]{logo.jpg}
+\end{frame}
+
+\begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+        \fill[ufopbordo] (current page.south west) rectangle (current page.north east);
+    \end{tikzpicture}
+    \vfill
+    \begin{center}
+        {\color{white}\fontsize{26}{30}\selectfont\bfseries Obrigado!}
+        
+        \vspace{0.4cm}
+        {\color{ufopdourado}\Large Universidade Federal de Ouro Preto}
+    \end{center}
+    \vfill
+\end{frame}
+
+\end{document}
