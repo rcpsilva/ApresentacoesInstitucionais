@@ -10,10 +10,11 @@
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{multicol}
-\usepackage{tikz}
 \usepackage{xcolor}
 \usepackage{ragged2e}
 \usepackage{fontawesome5}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
 
 % ------------------------------------------------
 % Cores institucionais (inspiradas na UFOP)
@@ -193,90 +194,128 @@
 
 \end{frame}
 % ------------------------------------------------
+%-------------------------------------------------
 
-\begin{frame}{Como funciona um Chatbot de Atendimento (LLM)}
+\begin{frame}{Como funciona um Chatbot de Atendimento}
+
+\centering
+
+\vspace{0.2cm}
+
+\begin{tikzpicture}[
+    node distance=3cm,
+    box/.style={
+        draw,
+        rounded corners,
+        align=center,
+        minimum width=2.5cm,
+        minimum height=1.5cm,
+        fill=ufopclaro,
+        text width=2.35cm
+    },
+    arrow/.style={->, thick, color=ufopcinza}
+]
+
+\node[box] (user) {
+\textbf{Usuário}\\
+\small texto ou voz\\
+\small consulta aberta
+};
+
+\node[box, right of = user] (orch) {
+\textbf{Orquestração}\\
+\small identifica tarefa\\
+\small e escolhe ferramentas
+};
+
+\node[box, right of = orch, fill=ufopdourado!15] (rag) {
+\textbf{RAG}\\
+\small recupera trechos\\
+\small da base institucional
+};
+
+\node[box, right of = rag] (llm) {
+\textbf{LLM}\\
+\small sintetiza resposta\\
+\small condicionada ao contexto
+};
+
+\node[box, right of = llm] (resp) {
+\textbf{Saída}\\
+\small resposta, ação\\
+\small ou handoff humano
+};
+
+\draw[arrow] (user) -- (orch);
+\draw[arrow] (orch) -- (rag);
+\draw[arrow] (rag) -- (llm);
+\draw[arrow] (llm) -- (resp);
+
+\end{tikzpicture}
+
+\vspace{0.35cm}
 
 \begin{columns}[T]
-
-%----------------------------------
-\begin{column}{0.6\textwidth}
-
-\textbf{\textcolor{ufopbordo}{Pipeline}}
-
-\vspace{0.2cm}
-
-\begin{enumerate}
-    \item Entrada (texto/voz)
-    \item \highlight{Orquestração} da tarefa
-    \item \highlight{RAG}: busca em base institucional
-    \item Uso de \highlight{APIs} (quando necessário)
-    \item \highlight{LLM}: geração da resposta
-    \item Verificação ou \highlight{handoff} humano
-\end{enumerate}
-
-\vspace{0.3cm}
-
-\highlight{Mudança central: de regras → geração condicionada por dados}
-
-\end{column}
-
-%----------------------------------
-\begin{column}{0.36\textwidth}
-
+\begin{column}{0.48\textwidth}
 \begin{block}{Vantagens}
 \begin{itemize}
-    \item Alta flexibilidade
-    \item Menor engenharia manual
-    \item Melhor cobertura de casos
+    \item maior cobertura de consultas
+    \item menor dependência de fluxos rígidos
+    \item integração com bases e APIs
 \end{itemize}
 \end{block}
-
-\vspace{0.2cm}
-
-\begin{block}{Riscos}
-\begin{itemize}
-    \item Alucinação
-    \item Dependência da base
-    \item Uso incorreto de APIs
-\end{itemize}
-\end{block}
-
+{\tiny \textcolor{ufopcinza}{
+Papadopoulos et al. (2025): \url{https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2025.1601440/full} \\
+Yang et al. (2025): \url{https://doi.org/10.1016/j.jss.2025.112436}
+}}s
 \end{column}
 
+\begin{column}{0.48\textwidth}
+\begin{block}{Riscos}
+\begin{itemize}
+    \item alucinação
+    \item recuperação inadequada (tipo de linguagem, informação antiga)
+    \item uso incorreto de ferramentas (prompt injection, autenticação)
+\end{itemize}
+\end{block}
+\end{column}
 \end{columns}
 
-\vspace{0.25cm}
+\vspace{0.15cm}
 
-{\tiny \textcolor{ufopcinza}{
-Papadopoulos et al. (2025), \textit{Evaluating chatbot architectures for public service delivery}: \url{https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2025.1601440/full} \\
-Yang et al. (2025), \textit{RAGVA: Engineering Retrieval Augmented Generation-based Virtual Assistant}: \url{https://arxiv.org/pdf/2502.14930}
-}}
+
 
 \end{frame}
 
+
 %-------------------------------------------------
-\begin{frame}{Exemplos de Aplicação}
+\begin{frame}{Chatbots Governamentais: Brasil e Mundo}
 
 \begin{columns}[T]
 
 %----------------------------------
-\begin{column}{0.5\textwidth}
+\begin{column}{0.48\textwidth}
 
 \textbf{\textcolor{ufopbordo}{Brasil}}
 
 \vspace{0.2cm}
 
 \begin{itemize}
-    \item Ouvidorias públicas (triagem automática)
-    \item Portal GOV.BR (serviços digitais)
-    \item Bots do SERPRO
+    \item \highlight{EvaTalk (ENAP)}\\
+    \small Atendimento na Escola Virtual de Governo
+
+    \vspace{0.2cm}
+
+    \item \highlight{MaIA (SERPRO / Comex)}\\
+    \small Suporte a importadores/exportadores
+
+    \vspace{0.2cm}
+
+    \item \highlight{GOV.BR e Ouvidorias}\\
+    \small Triagem e encaminhamento de demandas
 \end{itemize}
 
 \vspace{0.3cm}
-
-\begin{block}{Função}
-Triagem + encaminhamento + resposta
-\end{block}
 
 \end{column}
 
@@ -288,15 +327,23 @@ Triagem + encaminhamento + resposta
 \vspace{0.2cm}
 
 \begin{itemize}
-    \item Ask Jamie (Singapura)
-    \item Iniciativas analisadas pela OECD
+    \item \highlight{Ask Jamie (Singapura)}\\
+    \small Informação e busca multi-agência (\textit{``no wrong door''})
+
+    \vspace{0.2cm}
+
+    \item \highlight{UK Gov Chatbots (UK)}\\
+    \small Informação e busca de serviços (\textit{``check this answer''})
+
+    \vspace{0.2cm}
+
+    \item \highlight{Diia AI (Ucrânia)}\\
+    \small Informação e Serviços 
 \end{itemize}
 
 \vspace{0.3cm}
 
-\begin{block}{Escala}
-Atendimento 24/7 em múltiplas agências
-\end{block}
+
 
 \end{column}
 
@@ -305,12 +352,351 @@ Atendimento 24/7 em múltiplas agências
 \vspace{0.35cm}
 
 {\tiny \textcolor{ufopcinza}{
-GovTech Singapore: https://www.tech.gov.sg/products-and-services/ask-jamie/ \\
-SERPRO: https://www.serpro.gov.br \\
-OECD AI Gov: https://oecd.ai/en/dashboards/policy-initiatives
+EvaTalk: \url{https://www.researchgate.net/publication/341470770_EvaTalk_A_Chatbot_System_for_the_Brazilian_Government_Virtual_School} \\
+SERPRO MaIA: \url{https://www.serpro.gov.br/menu/noticias/noticias-2021/chatbot-integra-comex} \\
+Gov.br IA: \url{https://www.gov.br/governodigital/pt-br/noticias/mgi-aposta-em-ia-para-transformar-servicos-publicos} \\
+Ask Jamie: \url{https://www.tech.gov.sg/products-and-services/ask-jamie/} \\
+Diia AI: \url{https://oecd.ai/en/dashboards/policy-initiatives/diia-ai-assistant} \\
 }}
 
 \end{frame}
+
+
+%------------------------------------------------
+
+\begin{frame}{IA para Avaliação de Políticas Públicas}
+
+\centering
+
+\vspace{0.2cm}
+
+\begin{tikzpicture}[
+    node distance=3cm,
+    box/.style={
+        draw,
+        rounded corners,
+        align=center,
+        minimum width=2.6cm,
+        minimum height=1.4cm,
+        fill=ufopclaro,
+        text width=2.4cm
+    },
+    arrow/.style={->, thick, color=ufopcinza}
+]
+
+\node[box] (data) {
+\textbf{Dados}\\
+\small dados administrativos\\
+\small covariáveis (X)\\
+\small tratamento (T), resultado (Y)
+};
+
+\node[box, right of= data] (features) {
+\textbf{Preparação}\\
+\small feature engineering\\
+\small limpeza e integração
+};
+
+\node[box, right of= features, fill=ufopdourado!15] (model) {
+\textbf{Modelo Causal}\\
+\small causal forest\\
+\small double ML\\
+\small uplift models
+};
+
+\node[box, right of= model] (effects) {
+\textbf{Efeitos}\\
+\small ATE / CATE\\
+\small heterogeneidade
+};
+
+\node[box, right of= effects] (policy) {
+\textbf{Decisão}\\
+\small targeting\\
+\small redesenho da política
+};
+
+\draw[arrow] (data) -- (features);
+\draw[arrow] (features) -- (model);
+\draw[arrow] (model) -- (effects);
+\draw[arrow] (effects) -- (policy);
+
+\end{tikzpicture}
+
+\vspace{0.4cm}
+
+\begin{block}{Interpretação}
+IA permite estimar \highlight{efeitos causais heterogêneos}, respondendo:
+\textit{“o que funciona, para quem e em quais condições”}
+\end{block}
+
+\vspace{0.2cm}
+
+{\tiny \textcolor{ufopcinza}{
+OECD (2025): \url{https://www.oecd.org/en/publications/2025/06/governing-with-artificial-intelligence_398fa287/full-report/ai-in-policy-evaluation_c88cc2fd.html} \\
+Burlat et al. (2024): \url{https://www.sciencedirect.com/science/article/pii/S092753712400068X}
+}}
+
+\end{frame}
+
+%------------------------------------------------
+
+\begin{frame}{Detalhamento do Pipeline de Avaliação com IA}
+
+\begin{columns}[T]
+
+%----------------------------------
+\begin{column}{0.48\textwidth}
+
+\textbf{\textcolor{ufopbordo}{1. Dados}}
+
+\begin{itemize}
+    \item Variáveis observáveis ($X$)
+    \item Tratamento ($T$)
+    \item Resultado ($Y$)
+    \item Dados administrativos e longitudinais
+\end{itemize}
+
+\vspace{0.2cm}
+
+\textbf{\textcolor{ufopbordo}{2. Preparação}}
+
+\begin{itemize}
+    \item Integração de bases
+    \item Feature engineering
+    \item Controle de confundimento observável
+\end{itemize}
+
+\vspace{0.2cm}
+
+\textbf{\textcolor{ufopbordo}{3. Modelo Causal}}
+
+\begin{itemize}
+    \item Causal Forests
+    \item Double Machine Learning
+    \item Estimativa de $E[Y(1)-Y(0)\mid X]$
+\end{itemize}
+
+\end{column}
+
+%----------------------------------
+\begin{column}{0.48\textwidth}
+
+\textbf{\textcolor{ufopbordo}{4. Estimação de Efeitos}}
+
+\begin{itemize}
+    \item ATE (efeito médio)
+    \item CATE (efeito por grupo)
+    \item Identificação de heterogeneidade
+\end{itemize}
+
+\vspace{0.2cm}
+
+\textbf{\textcolor{ufopbordo}{5. Decisão}}
+
+\begin{itemize}
+    \item Targeting de políticas
+    \item Priorização de recursos
+    \item Redesenho de programas
+\end{itemize}
+
+\vspace{0.3cm}
+
+\begin{block}{Ideia central}
+IA permite passar de \textit{“efeito médio”} para
+\highlight{decisão orientada por heterogeneidade}
+\end{block}
+
+\end{column}
+
+\end{columns}
+
+\vspace{0.2cm}
+
+{\tiny \textcolor{ufopcinza}{
+OECD (2025): \url{https://www.oecd.org/en/publications/2025/06/governing-with-artificial-intelligence_398fa287/full-report/ai-in-policy-evaluation_c88cc2fd.html} \\
+Athey \& Imbens (2016): \url{https://www.pnas.org/doi/10.1073/pnas.1510489113}
+}}
+
+\end{frame}
+
+%------------------------------------------------
+
+\begin{frame}{Modelos Causais: Estimando o que não observamos}
+
+\centering
+
+\vspace{0.2cm}
+
+\begin{tikzpicture}[
+    every node/.style={
+        draw,
+        rounded corners,
+        align=center,
+        minimum width=3.4cm,
+        minimum height=1.4cm,
+        fill=ufopclaro,
+        text width=4cm
+    },
+    arrow/.style={->, thick, color=ufopcinza}
+]
+
+% Top row
+\node (treated) {
+\textbf{Com política ($T=1$)}\\
+\small $Y(1)$ observado
+};
+
+\node (counterfactual) [right=4.2cm of treated] {
+\textbf{Sem política ($T=0$)}\\
+\small $Y(0)$ não observado
+};
+
+% Bottom row
+\node (model) [below=1.6cm of treated, fill=ufopdourado!15] {
+\textbf{Modelo Causal}\\
+\small estima o contrafactual
+};
+
+\node (effect) [right=4.2cm of model] {
+\textbf{Efeito}\\
+\small $Y(1) - Y(0)$
+};
+
+% Arrows
+\draw[arrow] (treated) -- (model);
+\draw[arrow] (counterfactual) -- (model);
+\draw[arrow] (model) -- (effect);
+
+% Missing counterfactual
+\draw[arrow, dashed] (treated) -- (counterfactual);
+
+\end{tikzpicture}
+
+\vspace{0.4cm}
+
+\begin{block}{Ideia central}
+Não observamos o contrafactual diretamente.  
+Modelos estimam \highlight{$E[Y(1)-Y(0)\mid X]$}.
+\end{block}
+
+\vspace{0.2cm}
+
+{\tiny \textcolor{ufopcinza}{
+Athey \& Imbens (2016): \url{https://www.pnas.org/doi/10.1073/pnas.1510489113}
+}}
+
+\end{frame}
+
+%------------------------------------------------
+\begin{frame}{Contrafactual e Estimação de Efeito}
+
+\centering
+
+\vspace{0.2cm}
+
+\begin{tikzpicture}[
+    every node/.style={
+        draw,
+        rounded corners,
+        align=center,
+        minimum width=3.8cm,
+        minimum height=1.5cm,
+        fill=ufopclaro,
+        text width=3.3cm
+    },
+    arrow/.style={->, thick, color=ufopcinza}
+]
+
+% Top row
+\node (obs) at (-2.5,0) {
+\textbf{Observado}\\
+\small João participou\\
+\small $Y_i(1)=2000$
+};
+
+\node (cf) at (3,0) {
+\textbf{Contrafactual}\\
+\small João sem programa\\
+\small $Y_i(0)=?$ 
+};
+
+% Middle row
+\node (control) at (8,-2) {
+\textbf{Grupo comparável}\\
+\small indivíduos semelhantes\\
+\small sem tratamento
+};
+
+\node (estimate) at (3,-2) [fill=ufopdourado!15] {
+\textbf{Estimativa do contrafactual}\\
+\small $\hat{Y}_i(0)\approx 1500$
+};
+
+% Bottom row
+\node (effect) at (1.5,-4) {
+\textbf{Efeito estimado}\\
+\small $\hat{\tau}_i = Y_i(1)-\hat{Y}_i(0)$\\
+\small $= 2000 - 1500 = 500$
+};
+
+% Arrows
+\draw[arrow, dashed] (obs) -- (cf);
+\draw[arrow] (control) -- (estimate);
+\draw[arrow] (obs) -- (effect);
+\draw[arrow] (estimate) -- (effect);
+
+\end{tikzpicture}
+
+
+
+\end{frame}
+%------------------------------------------------
+%------------------------------------------------
+\begin{frame}{IA na Avaliação de Políticas Públicas}
+
+\begin{columns}[T]
+
+%----------------------------------
+\begin{column}{0.95\textwidth}
+
+\textbf{\textcolor{ufopbordo}{Aplicações Reais}}
+
+\vspace{0.3cm}
+
+\begin{itemize}
+
+    \item \highlight{Intervenção Educacional (EUA)}\\
+    \small Programa de \textit{mindset} em escolas (National Study of Learning Mindsets)\\
+    \small IA identifica heterogeneidade: escolas com maior ganho potencial\\
+    \small \textcolor{ufopcinza}{Athey \& Wager (2019)}
+
+    \item \highlight{Crime e evasão escolar (Chicago, EUA)}\\
+    \small Intervenções cognitivo-comportamentais para jovens em risco\\
+    \small Redução de prisões e melhora de engajamento escolar\\
+    \small \textcolor{ufopcinza}{Heller et al. (2017)}
+
+    \item \highlight{Aprendizado de Políticas (observacional)}\\
+    \small Construção de regras ótimas de tratamento $\pi(x)$ a partir de dados\\
+    \small Aplicável a emprego, saúde e assistência social\\
+    \small \textcolor{ufopcinza}{Athey \& Wager (2021)}
+
+\end{itemize}
+
+\end{column}
+
+\end{columns}
+
+\vspace{0.4cm}
+
+{\tiny \textcolor{ufopcinza}{
+Athey \& Wager (2019): \url{https://arxiv.org/abs/1902.07409} \\
+Heller et al. (2017): \url{https://doi.org/10.1093/qje/qjw033}\\
+Athey \& Wager (2021): \url{https://doi.org/10.3982/ECTA15732}\\
+}}
+
+\end{frame}
+
 %------------------------------------------------
 \begin{frame}{Desafio: Dados}
 

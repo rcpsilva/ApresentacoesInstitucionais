@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.10.30)  18 MAR 2026 11:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.10.30)  18 MAR 2026 19:12
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -642,58 +642,7 @@ Package: multicol 2024/05/23 v1.9h multicolumn formatting (FMi)
 \mult@nat@firstbox=\box121
 \colbreak@box=\box122
 \mc@col@check@num=\count358
-) (c:/texlive/2024/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (c:/texlive/2024/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
-Package: pgf 2023-01-15 v3.1.10 (3.1.10)
- (c:/texlive/2024/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
-File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfnodeparttextbox=\box123
-) (c:/texlive/2024/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
-File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
-) (c:/texlive/2024/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
-Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
-\pgf@nodesepstart=\dimen318
-\pgf@nodesepend=\dimen319
-) (c:/texlive/2024/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
-Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
-)) (c:/texlive/2024/texmf-dist/tex/latex/pgf/utilities/pgffor.sty (c:/texlive/2024/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
-Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
-\pgffor@iter=\dimen320
-\pgffor@skip=\dimen321
-\pgffor@stack=\toks48
-\pgffor@toks=\toks49
-)) (c:/texlive/2024/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
-Package: tikz 2023-01-15 v3.1.10 (3.1.10)
- (c:/texlive/2024/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
-File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgf@plot@mark@count=\count359
-\pgfplotmarksize=\dimen322
-)
-\tikz@lastx=\dimen323
-\tikz@lasty=\dimen324
-\tikz@lastxsaved=\dimen325
-\tikz@lastysaved=\dimen326
-\tikz@lastmovetox=\dimen327
-\tikz@lastmovetoy=\dimen328
-\tikzleveldistance=\dimen329
-\tikzsiblingdistance=\dimen330
-\tikz@figbox=\box124
-\tikz@figbox@bg=\box125
-\tikz@tempbox=\box126
-\tikz@tempbox@bg=\box127
-\tikztreelevel=\count360
-\tikznumberofchildren=\count361
-\tikznumberofcurrentchild=\count362
-\tikz@fig@count=\count363
- (c:/texlive/2024/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
-File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfmatrixcurrentrow=\count364
-\pgfmatrixcurrentcolumn=\count365
-\pgf@matrix@numberofcolumns=\count366
-)
-\tikz@expandcount=\count367
- (c:/texlive/2024/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
-File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
-))) (c:/texlive/2024/texmf-dist/tex/latex/ragged2e/ragged2e.sty
+) (c:/texlive/2024/texmf-dist/tex/latex/ragged2e/ragged2e.sty
 Package: ragged2e 2023/06/22 v3.6 ragged2e Package
 \CenteringLeftskip=\skip68
 \RaggedLeftLeftskip=\skip69
@@ -713,8 +662,8 @@ Package: ragged2e 2023/06/22 v3.6 ragged2e Package
 Package: expl3 2024-10-09 L3 programming layer (loader) 
  (c:/texlive/2024/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count368
-\l__pdf_internal_box=\box128
+\l__color_backend_stack_int=\count359
+\l__pdf_internal_box=\box123
 ))
 Package: fontawesome5 2022/05/02 v5.15.4 Font Awesome 5
  (c:/texlive/2024/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty
@@ -723,27 +672,80 @@ Package: l3keys2e 2024-08-16 LaTeX2e option processing using LaTeX3 keys
 Package: xparse 2024-08-16 L3 Experimental document command parser
 ) (c:/texlive/2024/texmf-dist/tex/latex/fontawesome5/fontawesome5-generic-helper.sty
 Package: fontawesome5-generic-helper 2022/05/02 v5.15.4 non-uTeX helper for fontawesome5
- (c:/texlive/2024/texmf-dist/tex/latex/fontawesome5/fontawesome5-mapping.def))) (c:/texlive/2024/texmf-dist/tex/latex/beamer/beamerthemeMadrid.sty (c:/texlive/2024/texmf-dist/tex/latex/beamer/beamercolorthemewhale.sty) (c:/texlive/2024/texmf-dist/tex/latex/beamer/beamercolorthemeorchid.sty) (c:/texlive/2024/texmf-dist/tex/latex/beamer/beamerinnerthemerounded.sty) (c:/texlive/2024/texmf-dist/tex/latex/beamer/beamerouterthemeinfolines.sty)) (./main.aux)
+ (c:/texlive/2024/texmf-dist/tex/latex/fontawesome5/fontawesome5-mapping.def))) (c:/texlive/2024/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (c:/texlive/2024/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
+ (c:/texlive/2024/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box124
+) (c:/texlive/2024/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (c:/texlive/2024/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen318
+\pgf@nodesepend=\dimen319
+) (c:/texlive/2024/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+)) (c:/texlive/2024/texmf-dist/tex/latex/pgf/utilities/pgffor.sty (c:/texlive/2024/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen320
+\pgffor@skip=\dimen321
+\pgffor@stack=\toks48
+\pgffor@toks=\toks49
+)) (c:/texlive/2024/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+ (c:/texlive/2024/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count360
+\pgfplotmarksize=\dimen322
+)
+\tikz@lastx=\dimen323
+\tikz@lasty=\dimen324
+\tikz@lastxsaved=\dimen325
+\tikz@lastysaved=\dimen326
+\tikz@lastmovetox=\dimen327
+\tikz@lastmovetoy=\dimen328
+\tikzleveldistance=\dimen329
+\tikzsiblingdistance=\dimen330
+\tikz@figbox=\box125
+\tikz@figbox@bg=\box126
+\tikz@tempbox=\box127
+\tikz@tempbox@bg=\box128
+\tikztreelevel=\count361
+\tikznumberofchildren=\count362
+\tikznumberofcurrentchild=\count363
+\tikz@fig@count=\count364
+ (c:/texlive/2024/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count365
+\pgfmatrixcurrentcolumn=\count366
+\pgf@matrix@numberofcolumns=\count367
+)
+\tikz@expandcount=\count368
+ (c:/texlive/2024/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))) (c:/texlive/2024/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (c:/texlive/2024/texmf-dist/tex/latex/beamer/beamerthemeMadrid.sty (c:/texlive/2024/texmf-dist/tex/latex/beamer/beamercolorthemewhale.sty) (c:/texlive/2024/texmf-dist/tex/latex/beamer/beamercolorthemeorchid.sty) (c:/texlive/2024/texmf-dist/tex/latex/beamer/beamerinnerthemerounded.sty) (c:/texlive/2024/texmf-dist/tex/latex/beamer/beamerouterthemeinfolines.sty)) (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 94.
-LaTeX Font Info:    ... okay on input line 94.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 94.
-LaTeX Font Info:    ... okay on input line 94.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 94.
-LaTeX Font Info:    ... okay on input line 94.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 94.
-LaTeX Font Info:    ... okay on input line 94.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 94.
-LaTeX Font Info:    ... okay on input line 94.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 94.
-LaTeX Font Info:    ... okay on input line 94.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 94.
-LaTeX Font Info:    ... okay on input line 94.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 94.
-LaTeX Font Info:    ... okay on input line 94.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 94.
-LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -798,64 +800,64 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 48
  (c:/texlive/2024/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-Package hyperref Info: Link coloring OFF on input line 94.
+Package hyperref Info: Link coloring OFF on input line 95.
  (./main.out) (./main.out)
 \@outlinefile=\write5
 \openout5 = `main.out'.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 94.
+(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 95.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 94.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 95.
 \symnumbers=\mathgroup6
 \sympureletters=\mathgroup7
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
-(Font)                  OT1/cmss/m/n --> T1/cmr/m/n on input line 94.
-LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 94.
+(Font)                  OT1/cmss/m/n --> T1/cmr/m/n on input line 95.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> T1/cmss/b/n on input line 94.
+(Font)                  OT1/cmr/bx/n --> T1/cmss/b/n on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmr/bx/n --> T1/cmss/b/n on input line 94.
-LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 94.
+(Font)                  OT1/cmr/bx/n --> T1/cmss/b/n on input line 95.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> T1/cmss/m/n on input line 94.
+(Font)                  OT1/cmss/m/n --> T1/cmss/m/n on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> T1/cmss/m/n on input line 94.
-LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 94.
+(Font)                  OT1/cmss/bx/n --> T1/cmss/m/n on input line 95.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> T1/cmss/m/it on input line 94.
+(Font)                  OT1/cmr/m/it --> T1/cmss/m/it on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> T1/cmss/m/it on input line 94.
-LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 94.
+(Font)                  OT1/cmr/bx/it --> T1/cmss/m/it on input line 95.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> T1/cmtt/m/n on input line 94.
+(Font)                  OT1/cmtt/m/n --> T1/cmtt/m/n on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> T1/cmtt/m/n on input line 94.
+(Font)                  OT1/cmtt/m/n --> T1/cmtt/m/n on input line 95.
 LaTeX Font Info:    Overwriting symbol font `numbers' in version `bold'
-(Font)                  T1/cmss/m/n --> T1/cmss/b/n on input line 94.
+(Font)                  T1/cmss/m/n --> T1/cmss/b/n on input line 95.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  T1/cmss/m/it --> T1/cmss/b/it on input line 94.
+(Font)                  T1/cmss/m/it --> T1/cmss/b/it on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `bold'
-(Font)                  OT1/cmss/b/n --> T1/cmr/b/n on input line 94.
+(Font)                  OT1/cmss/b/n --> T1/cmr/b/n on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  T1/cmss/b/n --> T1/cmss/b/n on input line 94.
+(Font)                  T1/cmss/b/n --> T1/cmss/b/n on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  T1/cmss/m/n --> T1/cmss/b/n on input line 94.
+(Font)                  T1/cmss/m/n --> T1/cmss/b/n on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  T1/cmss/m/it --> T1/cmss/b/it on input line 94.
+(Font)                  T1/cmss/m/it --> T1/cmss/b/it on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  T1/cmtt/m/n --> T1/cmtt/b/n on input line 94.
-LaTeX Font Info:    Redeclaring symbol font `pureletters' on input line 94.
+(Font)                  T1/cmtt/m/n --> T1/cmtt/b/n on input line 95.
+LaTeX Font Info:    Redeclaring symbol font `pureletters' on input line 95.
 LaTeX Font Info:    Encoding `T1' has changed to `OT1' for symbol font
-(Font)              `pureletters' in the math version `normal' on input line 94.
+(Font)              `pureletters' in the math version `normal' on input line 95.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `normal'
-(Font)                  T1/cmss/m/it --> OT1/mathkerncmss/m/sl on input line 94.
+(Font)                  T1/cmss/m/it --> OT1/mathkerncmss/m/sl on input line 95.
 LaTeX Font Info:    Encoding `T1' has changed to `OT1' for symbol font
-(Font)              `pureletters' in the math version `bold' on input line 94.
+(Font)              `pureletters' in the math version `bold' on input line 95.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  T1/cmss/b/it --> OT1/mathkerncmss/m/sl on input line 94.
+(Font)                  T1/cmss/b/it --> OT1/mathkerncmss/m/sl on input line 95.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  OT1/mathkerncmss/m/sl --> OT1/mathkerncmss/bx/sl on input line 94.
+(Font)                  OT1/mathkerncmss/m/sl --> OT1/mathkerncmss/bx/sl on input line 95.
  (c:/texlive/2024/texmf-dist/tex/latex/translator/translator-basic-dictionary-English.dict
 Dictionary: translator-basic-dictionary, Language: English 
 ) (c:/texlive/2024/texmf-dist/tex/latex/translator/translator-bibliography-dictionary-English.dict
@@ -869,32 +871,32 @@ Dictionary: translator-numbers-dictionary, Language: English
 ) (c:/texlive/2024/texmf-dist/tex/latex/translator/translator-theorem-dictionary-English.dict
 Dictionary: translator-theorem-dictionary, Language: English 
 ) (./main.nav)
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 94--94
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 95--95
 [][][][]  
  []
 
 
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 130--130
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 131--131
 [][][][]  
  []
 
 
 LaTeX Font Warning: Font shape `T1/cmss/m/n' in size <24> not available
-(Font)              size <24.88> substituted on input line 130.
+(Font)              size <24.88> substituted on input line 131.
 
 
 LaTeX Font Warning: Font shape `T1/cmss/bx/n' in size <24> not available
-(Font)              size <24.88> substituted on input line 130.
+(Font)              size <24.88> substituted on input line 131.
 
-LaTeX Font Info:    Trying to load font information for U+msa on input line 130.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 131.
 (c:/texlive/2024/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 130.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 131.
  (c:/texlive/2024/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for OT1+mathkerncmss on input line 130.
+LaTeX Font Info:    Trying to load font information for OT1+mathkerncmss on input line 131.
  (c:/texlive/2024/texmf-dist/tex/latex/sansmathaccent/ot1mathkerncmss.fd
 File: ot1mathkerncmss.fd 2020/01/31 Fontinst v1.933 font definitions for OT1/mathkerncmss.
 )
@@ -902,11 +904,11 @@ File: ot1mathkerncmss.fd 2020/01/31 Fontinst v1.933 font definitions for OT1/mat
 [1
 
 {c:/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2024/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 194--194
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 195--195
 [][][][]  
  []
 
-LaTeX Font Info:    Trying to load font information for U+fontawesomefree0 on input line 194.
+LaTeX Font Info:    Trying to load font information for U+fontawesomefree0 on input line 195.
 (c:/texlive/2024/texmf-dist/tex/latex/fontawesome5/ufontawesomefree0.fd)
 
 
@@ -917,16 +919,12 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 [2
 
 {c:/texlive/2024/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free0.enc}]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 255--255
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 288--288
 [][][][]  
  []
 
-LaTeX Font Info:    Trying to load font information for TS1+cmss on input line 255.
-(c:/texlive/2024/texmf-dist/tex/latex/base/ts1cmss.fd
-File: ts1cmss.fd 2023/04/13 v2.5m Standard LaTeX font definitions
-)
-LaTeX Font Info:    Trying to load font information for T1+cmtt on input line 255.
- (c:/texlive/2024/texmf-dist/tex/latex/base/t1cmtt.fd
+LaTeX Font Info:    Trying to load font information for T1+cmtt on input line 288.
+(c:/texlive/2024/texmf-dist/tex/latex/base/t1cmtt.fd
 File: t1cmtt.fd 2023/04/13 v2.5m Standard LaTeX font definitions
 )
 
@@ -937,8 +935,8 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 
 [3
 
-{c:/texlive/2024/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 313--313
+]
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 362--362
 [][][][]  
  []
 
@@ -952,7 +950,7 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 [4
 
 ]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 348--348
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 440--440
 [][][][]  
  []
 
@@ -966,8 +964,12 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 [5
 
 ]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 384--384
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 521--521
 [][][][]  
+ []
+
+
+Overfull \vbox (52.07385pt too high) detected at line 521
  []
 
 
@@ -980,7 +982,7 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 [6
 
 ]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 421--421
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 589--589
 [][][][]  
  []
 
@@ -994,7 +996,7 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 [7
 
 ]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 458--458
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 653--653
 [][][][]  
  []
 
@@ -1008,8 +1010,12 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 [8
 
 ]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 495--495
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 698--698
 [][][][]  
+ []
+
+
+Overfull \vbox (3.48112pt too high) detected at line 698
  []
 
 
@@ -1022,7 +1028,7 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 [9
 
 ]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 532--532
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 734--734
 [][][][]  
  []
 
@@ -1036,7 +1042,7 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 [10
 
 ]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 564--564
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 770--770
 [][][][]  
  []
 
@@ -1050,7 +1056,7 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 [11
 
 ]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 630--630
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 807--807
 [][][][]  
  []
 
@@ -1064,24 +1070,21 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 [12
 
 ]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 633--633
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 844--844
 [][][][]  
  []
 
 
-LaTeX Font Warning: Font shape `T1/cmss/m/n' in size <22> not available
-(Font)              size <20.74> substituted on input line 633.
 
 
-LaTeX Font Warning: Font shape `T1/cmss/bx/n' in size <22> not available
-(Font)              size <20.74> substituted on input line 633.
-
-
+Overfull \hbox (7.04442pt too wide) has occurred while \output is active
+[][][][] 
+ []
 
 [13
 
 ]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 698--698
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 881--881
 [][][][]  
  []
 
@@ -1095,30 +1098,10 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 [14
 
 ]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 738--738
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 918--918
 [][][][]  
  []
 
-<EMBRAPII_Logo.png, id=378, 522.45187pt x 206.27063pt>
-File: EMBRAPII_Logo.png Graphic file (type png)
-<use EMBRAPII_Logo.png>
-Package pdftex.def Info: EMBRAPII_Logo.png  used on input line 738.
-(pdftex.def)             Requested size: 100.56706pt x 39.70485pt.
-<logo_proppi.png, id=380, 1084.05pt x 1084.05pt>
-File: logo_proppi.png Graphic file (type png)
-<use logo_proppi.png>
-Package pdftex.def Info: logo_proppi.png  used on input line 738.
-(pdftex.def)             Requested size: 90.59982pt x 90.59642pt.
-<logo_nite3.png, id=381, 853.1875pt x 409.53pt>
-File: logo_nite3.png Graphic file (type png)
-<use logo_nite3.png>
-Package pdftex.def Info: logo_nite3.png  used on input line 738.
-(pdftex.def)             Requested size: 90.59982pt x 43.4862pt.
-<logomarca_incultec.png, id=382, 210.7875pt x 94.10156pt>
-File: logomarca_incultec.png Graphic file (type png)
-<use logomarca_incultec.png>
-Package pdftex.def Info: logomarca_incultec.png  used on input line 738.
-(pdftex.def)             Requested size: 90.59982pt x 40.44708pt.
 
 
 
@@ -1128,23 +1111,11 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 
 [15
 
- <./EMBRAPII_Logo.png> <./logo_proppi.png> <./logo_nite3.png> <./logomarca_incultec.png>]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 773--773
+]
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 950--950
 [][][][]  
  []
 
-File: logo_proppi.png Graphic file (type png)
-<use logo_proppi.png>
-Package pdftex.def Info: logo_proppi.png  used on input line 773.
-(pdftex.def)             Requested size: 90.59982pt x 90.59642pt.
-File: logo_nite3.png Graphic file (type png)
-<use logo_nite3.png>
-Package pdftex.def Info: logo_nite3.png  used on input line 773.
-(pdftex.def)             Requested size: 90.59982pt x 43.4862pt.
-File: logomarca_incultec.png Graphic file (type png)
-<use logomarca_incultec.png>
-Package pdftex.def Info: logomarca_incultec.png  used on input line 773.
-(pdftex.def)             Requested size: 90.59982pt x 40.44708pt.
 
 
 
@@ -1155,35 +1126,140 @@ Overfull \hbox (7.04442pt too wide) has occurred while \output is active
 [16
 
 ]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 786--786
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 1016--1016
 [][][][]  
  []
 
-<logo.jpg, id=411, 602.25pt x 331.2375pt>
-File: logo.jpg Graphic file (type jpg)
-<use logo.jpg>
-Package pdftex.def Info: logo.jpg  used on input line 786.
-(pdftex.def)             Requested size: 216.74202pt x 119.21002pt.
 
+
+
+Overfull \hbox (7.04442pt too wide) has occurred while \output is active
+[][][][] 
+ []
 
 [17
 
+]
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 1019--1019
+[][][][]  
+ []
+
+
+LaTeX Font Warning: Font shape `T1/cmss/m/n' in size <22> not available
+(Font)              size <20.74> substituted on input line 1019.
+
+
+LaTeX Font Warning: Font shape `T1/cmss/bx/n' in size <22> not available
+(Font)              size <20.74> substituted on input line 1019.
+
+
+
+[18
+
+]
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 1084--1084
+[][][][]  
+ []
+
+
+
+
+Overfull \hbox (7.04442pt too wide) has occurred while \output is active
+[][][][] 
+ []
+
+[19
+
+]
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 1124--1124
+[][][][]  
+ []
+
+<EMBRAPII_Logo.png, id=436, 522.45187pt x 206.27063pt>
+File: EMBRAPII_Logo.png Graphic file (type png)
+<use EMBRAPII_Logo.png>
+Package pdftex.def Info: EMBRAPII_Logo.png  used on input line 1124.
+(pdftex.def)             Requested size: 100.56706pt x 39.70485pt.
+<logo_proppi.png, id=438, 1084.05pt x 1084.05pt>
+File: logo_proppi.png Graphic file (type png)
+<use logo_proppi.png>
+Package pdftex.def Info: logo_proppi.png  used on input line 1124.
+(pdftex.def)             Requested size: 90.59982pt x 90.59642pt.
+<logo_nite3.png, id=439, 853.1875pt x 409.53pt>
+File: logo_nite3.png Graphic file (type png)
+<use logo_nite3.png>
+Package pdftex.def Info: logo_nite3.png  used on input line 1124.
+(pdftex.def)             Requested size: 90.59982pt x 43.4862pt.
+<logomarca_incultec.png, id=440, 210.7875pt x 94.10156pt>
+File: logomarca_incultec.png Graphic file (type png)
+<use logomarca_incultec.png>
+Package pdftex.def Info: logomarca_incultec.png  used on input line 1124.
+(pdftex.def)             Requested size: 90.59982pt x 40.44708pt.
+
+
+
+Overfull \hbox (7.04442pt too wide) has occurred while \output is active
+[][][][] 
+ []
+
+[20
+
+ <./EMBRAPII_Logo.png> <./logo_proppi.png> <./logo_nite3.png> <./logomarca_incultec.png>]
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 1159--1159
+[][][][]  
+ []
+
+File: logo_proppi.png Graphic file (type png)
+<use logo_proppi.png>
+Package pdftex.def Info: logo_proppi.png  used on input line 1159.
+(pdftex.def)             Requested size: 90.59982pt x 90.59642pt.
+File: logo_nite3.png Graphic file (type png)
+<use logo_nite3.png>
+Package pdftex.def Info: logo_nite3.png  used on input line 1159.
+(pdftex.def)             Requested size: 90.59982pt x 43.4862pt.
+File: logomarca_incultec.png Graphic file (type png)
+<use logomarca_incultec.png>
+Package pdftex.def Info: logomarca_incultec.png  used on input line 1159.
+(pdftex.def)             Requested size: 90.59982pt x 40.44708pt.
+
+
+
+Overfull \hbox (7.04442pt too wide) has occurred while \output is active
+[][][][] 
+ []
+
+[21
+
+]
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 1172--1172
+[][][][]  
+ []
+
+<logo.jpg, id=468, 602.25pt x 331.2375pt>
+File: logo.jpg Graphic file (type jpg)
+<use logo.jpg>
+Package pdftex.def Info: logo.jpg  used on input line 1172.
+(pdftex.def)             Requested size: 216.74202pt x 119.21002pt.
+
+
+[22
+
  <./logo.jpg>]
-Overfull \hbox (7.04442pt too wide) in paragraph at lines 800--800
+Overfull \hbox (7.04442pt too wide) in paragraph at lines 1186--1186
 [][][][]  
  []
 
 
 LaTeX Font Warning: Font shape `T1/cmss/m/n' in size <26> not available
-(Font)              size <24.88> substituted on input line 800.
+(Font)              size <24.88> substituted on input line 1186.
 
 
 LaTeX Font Warning: Font shape `T1/cmss/bx/n' in size <26> not available
-(Font)              size <24.88> substituted on input line 800.
+(Font)              size <24.88> substituted on input line 1186.
 
 
 
-[18
+[23
 
 ]
 \tf@nav=\write6
@@ -1209,18 +1285,18 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 624F159F525969CAB436777E4E8AC1F7;109.
  ) 
 Here is how much of TeX's memory you used:
- 29784 strings out of 473577
- 596285 string characters out of 5732224
- 949275 words of memory out of 5000000
- 52072 multiletter control sequences out of 15000+600000
- 584704 words of font info for 101 fonts, out of 8000000 for 9000
+ 29919 strings out of 473577
+ 598147 string characters out of 5732224
+ 952500 words of memory out of 5000000
+ 52198 multiletter control sequences out of 15000+600000
+ 585175 words of font info for 101 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 128i,15n,123p,472b,836s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2024/texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsi0600.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfss0600.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfss0800.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfss1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfss1095.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfss1200.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfss1440.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1095.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1200.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx2074.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx2488.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sftt0800.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sftt1095.pfb>
-Output written on main.pdf (18 pages, 627625 bytes).
+ 128i,15n,123p,472b,834s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2024/texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmss10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi8.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsi1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsi1095.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfss0600.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfss1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfss1095.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfss1200.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfss1440.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1095.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1200.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx2074.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx2488.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sftt0800.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sftt1095.pfb>
+Output written on main.pdf (23 pages, 693770 bytes).
 PDF statistics:
- 511 PDF objects out of 1000 (max. 8388607)
- 295 compressed objects within 3 object streams
- 38 named destinations out of 1000 (max. 500000)
- 934 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 583 PDF objects out of 1000 (max. 8388607)
+ 348 compressed objects within 4 object streams
+ 48 named destinations out of 1000 (max. 500000)
+ 970 words of extra memory for PDF output out of 10000 (max. 10000000)
 
