@@ -191,15 +191,127 @@
 
 \vspace{0.35cm}
 
-{\large \textcolor{ufopbordo}{\textbf{IA generativa e aplicações emergentes}}}
-
-\vspace{0.1cm}
-
-{\normalsize \textcolor{ufopcinza}{não formam necessariamente um novo eixo: elas \highlight{aprofundam} e \highlight{sofisticam} esses três grupos.}}
-
 \end{frame}
 % ------------------------------------------------
 
+\begin{frame}{Como funciona um Chatbot de Atendimento (LLM)}
+
+\begin{columns}[T]
+
+%----------------------------------
+\begin{column}{0.6\textwidth}
+
+\textbf{\textcolor{ufopbordo}{Pipeline}}
+
+\vspace{0.2cm}
+
+\begin{enumerate}
+    \item Entrada (texto/voz)
+    \item \highlight{Orquestração} da tarefa
+    \item \highlight{RAG}: busca em base institucional
+    \item Uso de \highlight{APIs} (quando necessário)
+    \item \highlight{LLM}: geração da resposta
+    \item Verificação ou \highlight{handoff} humano
+\end{enumerate}
+
+\vspace{0.3cm}
+
+\highlight{Mudança central: de regras → geração condicionada por dados}
+
+\end{column}
+
+%----------------------------------
+\begin{column}{0.36\textwidth}
+
+\begin{block}{Vantagens}
+\begin{itemize}
+    \item Alta flexibilidade
+    \item Menor engenharia manual
+    \item Melhor cobertura de casos
+\end{itemize}
+\end{block}
+
+\vspace{0.2cm}
+
+\begin{block}{Riscos}
+\begin{itemize}
+    \item Alucinação
+    \item Dependência da base
+    \item Uso incorreto de APIs
+\end{itemize}
+\end{block}
+
+\end{column}
+
+\end{columns}
+
+\vspace{0.25cm}
+
+{\tiny \textcolor{ufopcinza}{
+Papadopoulos et al. (2025), \textit{Evaluating chatbot architectures for public service delivery}: \url{https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2025.1601440/full} \\
+Yang et al. (2025), \textit{RAGVA: Engineering Retrieval Augmented Generation-based Virtual Assistant}: \url{https://arxiv.org/pdf/2502.14930}
+}}
+
+\end{frame}
+
+%-------------------------------------------------
+\begin{frame}{Exemplos de Aplicação}
+
+\begin{columns}[T]
+
+%----------------------------------
+\begin{column}{0.5\textwidth}
+
+\textbf{\textcolor{ufopbordo}{Brasil}}
+
+\vspace{0.2cm}
+
+\begin{itemize}
+    \item Ouvidorias públicas (triagem automática)
+    \item Portal GOV.BR (serviços digitais)
+    \item Bots do SERPRO
+\end{itemize}
+
+\vspace{0.3cm}
+
+\begin{block}{Função}
+Triagem + encaminhamento + resposta
+\end{block}
+
+\end{column}
+
+%----------------------------------
+\begin{column}{0.48\textwidth}
+
+\textbf{\textcolor{ufopbordo}{Internacional}}
+
+\vspace{0.2cm}
+
+\begin{itemize}
+    \item Ask Jamie (Singapura)
+    \item Iniciativas analisadas pela OECD
+\end{itemize}
+
+\vspace{0.3cm}
+
+\begin{block}{Escala}
+Atendimento 24/7 em múltiplas agências
+\end{block}
+
+\end{column}
+
+\end{columns}
+
+\vspace{0.35cm}
+
+{\tiny \textcolor{ufopcinza}{
+GovTech Singapore: https://www.tech.gov.sg/products-and-services/ask-jamie/ \\
+SERPRO: https://www.serpro.gov.br \\
+OECD AI Gov: https://oecd.ai/en/dashboards/policy-initiatives
+}}
+
+\end{frame}
+%------------------------------------------------
 \begin{frame}{Desafio: Dados}
 
 \begin{columns}[T]
@@ -448,6 +560,72 @@ Inovação \quad $\leftrightarrow$ \quad Legitimidade Democrática
 \vspace{0.4cm}
 
 \highlight{O desafio não é apenas técnico — é institucional e político}
+
+\end{frame}
+
+% ------------------------------------------------
+
+\begin{frame}{IA em Políticas Públicas: Um Framework Integrado}
+
+\centering
+
+\vspace{0.2cm}
+
+\begin{tikzpicture}[
+    node distance=2.8cm,
+    every node/.style={draw, rounded corners, align=center, minimum width=3.2cm, minimum height=1.4cm},
+    arrow/.style={->, thick, color=ufopcinza}
+]
+
+% Nodes
+\node (apps) [fill=ufopclaro] {
+\textbf{Aplicações}\\
+\small Atendimento\\
+\small Gestão\\
+\small Políticas
+};
+
+\node (data) [right of=apps, xshift=1.2cm, fill=ufopclaro] {
+\textbf{Dados \& Modelos}\\
+\small Qualidade\\
+\small Viés\\
+\small Complexidade
+};
+
+\node (gov) [right of=data, xshift=1.2cm, fill=ufopclaro] {
+\textbf{Governança}\\
+\small Transparência\\
+\small Accountability\\
+\small Privacidade
+};
+
+\node (decision) [right of=gov, xshift=1.2cm, fill=ufopclaro] {
+\textbf{Decisão Pública}\\
+\small Alocação\\
+\small Priorização\\
+\small Avaliação
+};
+
+% Arrows
+\draw[arrow] (apps) -- (data);
+\draw[arrow] (data) -- (gov);
+\draw[arrow] (gov) -- (decision);
+
+% Feedback loop
+\draw[arrow, dashed] (decision.south) .. controls +(0,-1.2) and +(0,-1.2) .. (apps.south);
+
+\end{tikzpicture}
+
+\vspace{0.5cm}
+
+\begin{block}{Leitura}
+Aplicações de IA dependem de \highlight{dados e modelos}, que exigem \highlight{governança}, e culminam em \highlight{decisões públicas}.  
+Essas decisões retroalimentam o sistema, criando um \textbf{ciclo contínuo}.
+\end{block}
+
+\vspace{0.2cm}
+
+\highlight{O ponto crítico: governar o ciclo — não apenas a tecnologia}
 
 \end{frame}
 
