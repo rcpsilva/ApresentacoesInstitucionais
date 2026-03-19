@@ -130,6 +130,38 @@
     \end{center}
 \end{frame}
 
+
+% ---------------------------------------------
+\begin{frame}{Rodrigo e IA}
+
+\begin{columns}[T]
+\begin{column}{0.90\textwidth}
+    \begin{itemize}
+        \item Bacharelado em Ciência da Computação (UFOP)\\
+        \small \textcolor{ufopcinza}{Algortimos Evolutivos e Otimização não-linear}
+        \item Mestrado em Engenharia Elétrica (UFMG)\\
+        \small \textcolor{ufopcinza}{Aprendizado por Reforço para Calibração de Algoritmos Evolutivos}
+        \item Doutorado em Engenharia Elétricas (McGill University)\\
+        \small \textcolor{ufopcinza}{Aprendizado de Máquina (Supervisionado) para Projeto de Dispositvos Eletromagnéticos}
+        \item UFOP - Docente\\
+        \small \textcolor{ufopcinza}{Aplicações de Machine Learning na Indústria}\\
+        \small \textcolor{ufopcinza}{Aplicações de Machine Learning na Saúde}\\
+        \small \textcolor{ufopcinza}{Aprendizado Federado - Privacidade Importa}\\
+    \end{itemize}
+
+    \includegraphics[width = 0.5\textwidth]{csi_logo_new.png} \hfill \includegraphics[width = 0.15\textwidth]{logo_decom.png}  
+
+\end{column}
+
+
+
+\end{columns}
+
+
+
+\end{frame}
+% ---------------------------------------------
+
 % ------------------------------------------------
 \begin{frame}{Grandes Grupos de Aplicações de IA em Políticas Públicas}
 
@@ -194,7 +226,7 @@
 
 \end{frame}
 % ------------------------------------------------
-%-------------------------------------------------
+
 
 \begin{frame}{Como funciona um Chatbot de Atendimento}
 
@@ -266,8 +298,8 @@
 \end{block}
 {\tiny \textcolor{ufopcinza}{
 Papadopoulos et al. (2025): \url{https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2025.1601440/full} \\
-Yang et al. (2025): \url{https://doi.org/10.1016/j.jss.2025.112436}
-}}s
+Yang et al. (2025): \url{https://doi.org/10.1016/j.jss.2025.112436}\\
+}}
 \end{column}
 
 \begin{column}{0.48\textwidth}
@@ -361,6 +393,262 @@ Diia AI: \url{https://oecd.ai/en/dashboards/policy-initiatives/diia-ai-assistant
 
 \end{frame}
 
+%-------------------------------------------------
+
+\begin{frame}{IA para Gestão e Operação Pública}
+
+\centering
+
+\vspace{0.2cm}
+
+\begin{tikzpicture}[
+    node distance=3cm,
+    box/.style={
+        draw,
+        rounded corners,
+        align=center,
+        minimum width=2.6cm,
+        minimum height=1.4cm,
+        fill=ufopclaro,
+        text width=2.4cm
+    },
+    arrow/.style={->, thick, color=ufopcinza}
+]
+
+\node[box] (data) {
+\textbf{Dados}\\
+\small processos administrativos\\
+\small registros operacionais\\
+\small filas, demanda, custos
+};
+
+\node[box, right of= data] (prep) {
+\textbf{Preparação}\\
+\small integração de bases\\
+\small limpeza\\
+\small construção de indicadores
+};
+
+\node[box, right of= prep, fill=ufopdourado!15] (model) {
+\textbf{Modelo}\\
+\small previsão\\
+\small classificação\\
+\small otimização
+};
+
+\node[box, right of= model] (insight) {
+\textbf{Saídas}\\
+\small risco\\
+\small prioridade\\
+\small previsão de demanda
+};
+
+\node[box, right of= insight] (decision) {
+\textbf{Ação}\\
+\small alocação\\
+\small automação\\
+\small monitoramento
+};
+
+\draw[arrow] (data) -- (prep);
+\draw[arrow] (prep) -- (model);
+\draw[arrow] (model) -- (insight);
+\draw[arrow] (insight) -- (decision);
+
+\end{tikzpicture}
+
+\vspace{0.4cm}
+
+\begin{block}{Ideias centrais}
+\begin{itemize}
+    \item IA permite transformar dados operacionais em \highlight{decisões de gestão}, apoiando \textit{priorização, alocação de recursos, automação de rotinas e resposta à demanda}.
+    \item IA permite passar de gestão \textit{reativa} para \highlight{gestão preditiva e orientada por dados}
+\end{itemize}
+    
+\end{block}
+
+\end{frame}
+
+%------------------------------------------------
+
+\begin{frame}{Modelos Operacionais: Antecipando o que vai acontecer}
+
+\centering
+
+\vspace{0.2cm}
+
+\begin{tikzpicture}[
+    every node/.style={
+        draw,
+        rounded corners,
+        align=center,
+        minimum width=3.4cm,
+        minimum height=1.4cm,
+        fill=ufopclaro,
+        text width=4cm
+    },
+    arrow/.style={->, thick, color=ufopcinza}
+]
+
+% Top row
+\node (current) {
+\textbf{Situação Atual}\\
+\small filas, pedidos, estoque\\
+\small capacidade disponível
+};
+
+\node (future) [right=4.2cm of current] {
+\textbf{Situação Futura}\\
+\small demanda esperada\\
+\small risco de atraso ou falha
+};
+
+% Bottom row
+\node (model) [below=1.6cm of current, fill=ufopdourado!15] {
+\textbf{Modelo Operacional}\\
+\small estima risco, demanda\\
+\small ou prioridade
+};
+
+\node (action) [right=4.2cm of model] {
+\textbf{Ação de Gestão}\\
+\small realocar recursos\\
+\small ajustar processos
+};
+
+% Arrows
+\draw[arrow] (current) -- (model);
+\draw[arrow, dashed] (current) -- (future);
+\draw[arrow] (future) -- (model);
+\draw[arrow] (model) -- (action);
+
+\end{tikzpicture}
+
+\vspace{0.4cm}
+
+\begin{block}{Ideia central}
+A gestão pública frequentemente decide sob incerteza.  
+Modelos estimam \highlight{o que provavelmente acontecerá}, para apoiar
+\highlight{ação antecipada}, e não apenas resposta posterior.
+\end{block}
+
+\end{frame}
+
+%------------------------------------------------
+
+\begin{frame}{Exemplo: Priorização Operacional}
+
+\centering
+
+\vspace{0.2cm}
+
+\begin{tikzpicture}[
+    every node/.style={
+        draw,
+        rounded corners,
+        align=center,
+        minimum width=3.8cm,
+        minimum height=1.5cm,
+        fill=ufopclaro,
+        text width=4cm
+    },
+    arrow/.style={->, thick, color=ufopcinza}
+]
+
+% Top row
+\node (case) at (-2.5,0) {
+\textbf{Caso recebido}\\
+\small solicitação registrada\\
+\small ou processo iniciado
+};
+
+\node (unknown) at (3,0) {
+\textbf{Risco futuro}\\
+\small atraso? fraude?\\
+\small alta prioridade?
+};
+
+% Middle row
+\node (history) at (8,-1.8) {
+\textbf{Base histórica}\\
+\small casos semelhantes\\
+\small resultados passados
+};
+
+\node (estimate) at (3,-1.8) [fill=ufopdourado!15] {
+\textbf{Estimativa}\\
+\small score de risco\\
+\small ou prioridade
+};
+
+% Bottom row
+\node (decision) at (1.5,-3.5) {
+\textbf{Decisão operacional}\\
+\small encaminhar, priorizar\\
+\small auditar ou automatizar
+};
+
+% Arrows
+\draw[arrow, dashed] (case) -- (unknown);
+\draw[arrow] (history) -- (estimate);
+\draw[arrow] (case) -- (estimate);
+\draw[arrow] (estimate) -- (decision);
+
+\end{tikzpicture}
+
+\vspace{0.35cm}
+
+\begin{block}{Leitura}
+Em gestão e operação, IA frequentemente produz um \highlight{score operacional}:
+uma estimativa de risco, prioridade ou demanda que orienta a ação administrativa.
+\end{block}
+
+\end{frame}
+
+%------------------------------------------------
+
+\begin{frame}{IA na Gestão e Operação Pública}
+
+\begin{columns}[T]
+
+%----------------------------------
+\begin{column}{0.95\textwidth}
+
+
+\begin{itemize}
+    \item \highlight{Detecção de fraudes e anomalias}\\
+    \small Identificação de padrões suspeitos em compras públicas, contratos e transações\\
+    \small \textcolor{ufopcinza}{IA apoia auditoria e priorização de investigações}
+
+    \item \highlight{Previsão de demanda por serviços}\\
+    \small Modelos estimam demanda futura, por exemplo em serviços de emergência em saúde\\
+    \small \textcolor{ufopcinza}{IA apoia planejamento de capacidade e resposta operacional}
+
+    \item \highlight{Classificação de risco e triagem}\\
+    \small Casos podem ser classificados por risco ou urgência para apoiar decisão humana\\
+    \small \textcolor{ufopcinza}{IA produz scores para priorização, não decisão autônoma}
+
+    \item \highlight{Alocação de recursos e inspeções}\\
+    \small Apoio à distribuição de equipes, patrulhas e agendas de fiscalização sob restrições\\
+    \small \textcolor{ufopcinza}{IA apoia eficiência operacional e focalização de esforços}
+\end{itemize}
+
+\end{column}
+
+\end{columns}
+
+\vspace{0.35cm}
+
+{\tiny \textcolor{ufopcinza}{
+Bolton \& Hand (2002): \url{https://doi.org/10.1214/ss/1042727940} \\
+Velasco et al. (2021): \url{https://onlinelibrary.wiley.com/doi/10.1111/itor.12811} \\
+Shahidian et al. (2025): \url{https://www.sciencedirect.com/science/article/pii/S0360835224008878} \\
+Kleinberg et al. (2018): \url{https://academic.oup.com/qje/article-abstract/133/1/237/4095198} \\
+Mao \& Perrault (2025): \url{https://arxiv.org/pdf/2502.00045}\\
+}}
+
+\end{frame}
+%------------------------------------------------
 
 %------------------------------------------------
 
@@ -652,45 +940,41 @@ Athey \& Imbens (2016): \url{https://www.pnas.org/doi/10.1073/pnas.1510489113}
 
 \end{frame}
 %------------------------------------------------
+
 %------------------------------------------------
 \begin{frame}{IA na Avaliação de Políticas Públicas}
 
-\begin{columns}[T]
-
-%----------------------------------
-\begin{column}{0.95\textwidth}
-
-\textbf{\textcolor{ufopbordo}{Aplicações Reais}}
+\textbf{\textcolor{ufopbordo}{Exemplos concretos}}
 
 \vspace{0.3cm}
 
 \begin{itemize}
 
-    \item \highlight{Intervenção Educacional (EUA)}\\
-    \small Programa de \textit{mindset} em escolas (National Study of Learning Mindsets)\\
-    \small IA identifica heterogeneidade: escolas com maior ganho potencial\\
-    \small \textcolor{ufopcinza}{Athey \& Wager (2019)}
+    \item \highlight{Mindset e desempenho escolar (EUA)}\\
+    \small No \textit{National Study of Learning Mindsets}, métodos como \textit{causal forests}
+    foram usados para estimar heterogeneidade de efeitos entre escolas e perfis de estudantes.\\
+    \small \textcolor{ufopcinza}{Pergunta: em quais contextos a intervenção educacional gera maior ganho?}
 
-    \item \highlight{Crime e evasão escolar (Chicago, EUA)}\\
-    \small Intervenções cognitivo-comportamentais para jovens em risco\\
-    \small Redução de prisões e melhora de engajamento escolar\\
-    \small \textcolor{ufopcinza}{Heller et al. (2017)}
+    \vspace{0.25cm}
 
-    \item \highlight{Aprendizado de Políticas (observacional)}\\
-    \small Construção de regras ótimas de tratamento $\pi(x)$ a partir de dados\\
-    \small Aplicável a emprego, saúde e assistência social\\
-    \small \textcolor{ufopcinza}{Athey \& Wager (2021)}
+    \item \highlight{Crime, evasão e engajamento escolar (Chicago, EUA)}\\
+    \small Heller et al. avaliaram intervenções cognitivo-comportamentais para jovens em risco,
+    encontrando redução de prisões e melhora de engajamento escolar.\\
+    \small \textcolor{ufopcinza}{Pergunta: quais grupos se beneficiam mais e onde priorizar a política?}
+
+    \vspace{0.25cm}
+
+    \item \highlight{Da avaliação ao targeting}\\
+    \small A literatura de \textit{policy learning} mostra como usar dados observacionais para
+    construir regras de decisão $\pi(x)$, respeitando restrições de orçamento, simplicidade ou equidade.\\
+    \small \textcolor{ufopcinza}{Pergunta: como transformar evidência em regra de alocação?}
 
 \end{itemize}
 
-\end{column}
-
-\end{columns}
-
-\vspace{0.4cm}
+\vspace{0.3cm}
 
 {\tiny \textcolor{ufopcinza}{
-Athey \& Wager (2019): \url{https://arxiv.org/abs/1902.07409} \\
+Athey, Tibshirani \& Wager (2019): \url{https://arxiv.org/abs/1902.07409} \\
 Heller et al. (2017): \url{https://doi.org/10.1093/qje/qjw033}\\
 Athey \& Wager (2021): \url{https://doi.org/10.3982/ECTA15732}\\
 }}
@@ -698,252 +982,107 @@ Athey \& Wager (2021): \url{https://doi.org/10.3982/ECTA15732}\\
 \end{frame}
 
 %------------------------------------------------
-\begin{frame}{Desafio: Dados}
-
-\begin{columns}[T]
-
-\begin{column}{0.6\textwidth}
-
-\begin{itemize}
-    \item Dados incompletos, desatualizados ou inconsistentes
-    \item Fragmentação entre órgãos (silos de dados)
-    \item Baixa interoperabilidade e padronização
-    \item Dificuldade de integração em tempo real
-\end{itemize}
-
-\vspace{0.3cm}
-
-\highlight{Decisões baseadas em dados frágeis tendem a escalar erros}
-
-\end{column}
-
-\begin{column}{0.38\textwidth}
-
-\begin{block}{Risco}
-Modelos aprendem padrões incorretos ou enviesados
-\end{block}
-
-\begin{block}{Exemplo}
-Regiões com menor registro de dados parecem ter menor demanda
-\end{block}
-
-\end{column}
-
-\end{columns}
-
-\end{frame}
-%-------------------------------------------------
-
-\begin{frame}{Desafio: Viés e Equidade}
-
-\begin{columns}[T]
-
-\begin{column}{0.6\textwidth}
-
-\begin{itemize}
-    \item Dados históricos refletem desigualdades sociais
-    \item Modelos podem amplificar vieses existentes
-    \item Impacto desigual entre grupos populacionais
-    \item Dificuldade de formalizar "justiça"
-\end{itemize}
-
-\vspace{0.3cm}
-
-\highlight{IA pode institucionalizar desigualdades existentes}
-
-\end{column}
-
-\begin{column}{0.38\textwidth}
-
-\begin{block}{Risco}
-Discriminação algorítmica em larga escala
-\end{block}
-
-\begin{block}{Exemplo}
-Priorização desigual em saúde ou assistência social
-\end{block}
-
-\end{column}
-
-\end{columns}
-
-\end{frame}
-
-% ------------------------------------------------
-
-\begin{frame}{Desafio: Transparência e Explicabilidade}
-
-\begin{columns}[T]
-
-\begin{column}{0.6\textwidth}
-
-\begin{itemize}
-    \item Modelos complexos são difíceis de interpretar
-    \item Decisões automatizadas são pouco transparentes
-    \item Limitações na auditoria externa
-    \item Barreiras para controle social
-\end{itemize}
-
-\vspace{0.3cm}
-
-\highlight{Decisões públicas precisam ser compreensíveis}
-
-\end{column}
-
-\begin{column}{0.38\textwidth}
-
-\begin{block}{Risco}
-Opacidade institucional
-\end{block}
-
-\begin{block}{Exemplo}
-Cidadão não entende por que foi negado um benefício
-\end{block}
-
-\end{column}
-
-\end{columns}
-
-\end{frame}
-
-% -----------------------------------------------
-
-\begin{frame}{Desafio: Governança e Accountability}
-
-\begin{columns}[T]
-
-\begin{column}{0.6\textwidth}
-
-\begin{itemize}
-    \item Ambiguidade de responsabilidade
-    \item Delegação excessiva à tecnologia
-    \item Falta de frameworks institucionais claros
-    \item Dificuldade de supervisão contínua
-\end{itemize}
-
-\vspace{0.3cm}
-
-\highlight{Quem responde por decisões algorítmicas?}
-
-\end{column}
-
-\begin{column}{0.38\textwidth}
-
-\begin{block}{Risco}
-Diluição de responsabilidade
-\end{block}
-
-\begin{block}{Exemplo}
-Decisão errada sem responsável claro
-\end{block}
-
-\end{column}
-
-\end{columns}
-
-\end{frame}
-
-% -----------------------------------------------
-
-\begin{frame}{Desafio: Privacidade e Segurança}
-
-\begin{columns}[T]
-
-\begin{column}{0.6\textwidth}
-
-\begin{itemize}
-    \item Uso de dados sensíveis (saúde, renda, comportamento)
-    \item Risco de vazamento e reidentificação
-    \item Ataques adversariais (inference attacks)
-    \item Conflito entre utilidade e proteção
-\end{itemize}
-
-\vspace{0.3cm}
-
-\highlight{Mais dados $\Rightarrow$ mais risco}
-
-\end{column}
-
-\begin{column}{0.38\textwidth}
-
-\begin{block}{Risco}
-Exposição de informações sensíveis
-\end{block}
-
-\begin{block}{Exemplo}
-Reconstrução de dados a partir de modelos
-\end{block}
-
-\end{column}
-
-\end{columns}
-
-\end{frame}
-
-% ------------------------------------------------
-
-\begin{frame}{Desafio: Capacidade Institucional}
-
-\begin{columns}[T]
-
-\begin{column}{0.6\textwidth}
-
-\begin{itemize}
-    \item Escassez de profissionais qualificados
-    \item Dependência de fornecedores externos
-    \item Dificuldade de escalar soluções
-    \item Baixa maturidade digital em órgãos públicos
-\end{itemize}
-
-\vspace{0.3cm}
-
-\highlight{IA não falha no modelo — falha na implementação}
-
-\end{column}
-
-\begin{column}{0.38\textwidth}
-
-\begin{block}{Risco}
-Projetos piloto que não escalam
-\end{block}
-
-\begin{block}{Exemplo}
-Soluções isoladas sem integração institucional
-\end{block}
-
-\end{column}
-
-\end{columns}
-
-\end{frame}
-
-% ------------------------------------------------
-
-\begin{frame}{Tensões na IA para Políticas Públicas}
+\begin{frame}{Desafios da IA em Políticas Públicas}
 
 \centering
 
-\vspace{0.3cm}
+\vspace{-0.5cm}
 
-\begin{block}{\centering Tensões Fundamentais}
-\centering
-\vspace{0.2cm}
+\begin{columns}[T,onlytextwidth]
 
-\Large
+%----------------------------------
+\begin{column}{0.32\textwidth}
+\begin{block}{\centering Dados}
+\small
+\begin{itemize}
+    \item Incompletos / inconsistentes
+    \item Silos entre órgãos
+    \item Baixa interoperabilidade
+\end{itemize}
 
-Eficiência \quad $\leftrightarrow$ \quad Equidade
 
-\vspace{0.3cm}
-
-Automação \quad $\leftrightarrow$ \quad Controle Humano
-
-\vspace{0.3cm}
-
-Inovação \quad $\leftrightarrow$ \quad Legitimidade Democrática
-
+\textcolor{ufopcinza}{\textbf{Risco:} decisões baseadas em dados frágeis}
 \end{block}
 
-\vspace{0.4cm}
+\vspace{-0.3cm}
+
+
+\begin{block}{\centering Capacidade}
+\small
+\begin{itemize}
+    \item Falta de especialistas
+    \item Dependência externa
+    \item Baixa maturidade digital
+\end{itemize}
+
+
+\textcolor{ufopcinza}{\textbf{Risco:} soluções que não escalam}
+\end{block}
+
+
+\end{column}
+
+%----------------------------------
+\begin{column}{0.32\textwidth}
+\begin{block}{\centering Transparência}
+\small
+\begin{itemize}
+    \item Modelos complexos
+    \item Baixa interpretabilidade
+    \item Auditoria limitada
+\end{itemize}
+
+
+\textcolor{ufopcinza}{\textbf{Risco:} opacidade institucional}
+\end{block}
+
+\vspace{-0.3cm}
+
+\begin{block}{\centering Governança}
+\small
+\begin{itemize}
+    \item Responsabilidade difusa
+    \item Falta de regras claras
+    \item Supervisão limitada
+\end{itemize}
+
+
+\textcolor{ufopcinza}{\textbf{Risco:} ausência de accountability}
+\end{block}
+\end{column}
+
+%----------------------------------
+\begin{column}{0.32\textwidth}
+\begin{block}{\centering Privacidade}
+\small
+\begin{itemize}
+    \item Dados sensíveis
+    \item Vazamento / reidentificação
+    \item Ataques adversariais
+\end{itemize}
+
+
+\textcolor{ufopcinza}{\textbf{Risco:} exposição de dados}
+\end{block}
+
+\vspace{-0.3cm}
+
+\begin{block}{\centering Viés \& Equidade}
+\small
+\begin{itemize}
+    \item Dados refletem desigualdades
+    \item Amplificação de vieses
+    \item Impactos desiguais
+\end{itemize}
+
+
+\textcolor{ufopcinza}{\textbf{Risco:} discriminação em escala}
+\end{block}
+\end{column}
+
+\end{columns}
+
+
 
 \highlight{O desafio não é apenas técnico — é institucional e político}
 
@@ -1004,19 +1143,12 @@ Inovação \quad $\leftrightarrow$ \quad Legitimidade Democrática
 
 \vspace{0.5cm}
 
-\begin{block}{Leitura}
-Aplicações de IA dependem de \highlight{dados e modelos}, que exigem \highlight{governança}, e culminam em \highlight{decisões públicas}.  
-Essas decisões retroalimentam o sistema, criando um \textbf{ciclo contínuo}.
-\end{block}
-
-\vspace{0.2cm}
-
 \highlight{O ponto crítico: governar o ciclo — não apenas a tecnologia}
 
 \end{frame}
 
 % ------------------------------------------------
-\section{Sobre a UFOP}
+\section{A UFOP}
 
 \begin{frame}{UFOP: História e Panorama Atual}
 
@@ -1123,48 +1255,53 @@ Essas decisões retroalimentam o sistema, criando um \textbf{ciclo contínuo}.
 
 \end{frame}
 
-% ------------------------------------------------
-\begin{frame}{Pesquisa Aplicada}
+
+%------------------------------------------------
+\begin{frame}{Projeto: IA para Pedidos no Fala.Br}
 
 \begin{columns}[T]
 
-% ----------------------------------
-\begin{column}{0.58\textwidth}
+%----------------------------------
+\begin{column}{0.48\textwidth}
+
+\textbf{\textcolor{ufopbordo}{Problema}}
 
 \begin{itemize}
-    \item Incubação e empreendedorismo via \highlight{Incultec}
-    
-    \begin{itemize}
-        \item
-    \end{itemize}
+    \item Plataforma \highlight{Fala.Br}: pedidos de acesso à informação e ouvidoria
+    \item Necessidade de classificar automaticamente segundo \highlight{enunciados CGU}
+    \item Foco nos \highlight{Enunciados 10, 11 e 12}
 \end{itemize}
 
 \vspace{0.3cm}
 
+\begin{block}{Contexto}
+Projeto vinculado ao \highlight{Edital UNESCO 914BRZ5016}  
+em parceria com a \highlight{CGU}
+\end{block}
+
 \end{column}
 
-\begin{column}{0.38\textwidth}
+%----------------------------------
+\begin{column}{0.48\textwidth}
+
 \centering
-\begin{tabular}{c}
-    \includegraphics[width=0.55\textwidth]{logo_proppi.png}\\
-    \includegraphics[width=0.55\textwidth]{logo_nite3.png}\\
-     \  \\
-    \includegraphics[width=0.55\textwidth]{logomarca_incultec.png}\\
-\end{tabular}
+
+    \includegraphics[width=0.8\textwidth]{eduardo_falabr.jpg}\\
+
+    \includegraphics[width=0.5\textwidth]{logo-falabr-azul.png}
 
 \end{column}
 
 \end{columns}
 
 \end{frame}
-
 % ------------------------------------------------
 \begin{frame}[plain]
 \begin{block}{Contato}
 \begin{itemize}
     \item Site institucional: \texttt{www.ufop.br}
-    \item Unidade / departamento / programa
-    \item E-mail do apresentador
+    \item ICEB / Departamento de Computação
+    \item E-mail: rodrigo.silva@ufop.edu.br
 \end{itemize}
 \end{block}
 \centering
@@ -1178,9 +1315,7 @@ Essas decisões retroalimentam o sistema, criando um \textbf{ciclo contínuo}.
     \vfill
     \begin{center}
         {\color{white}\fontsize{26}{30}\selectfont\bfseries Obrigado!}
-        
-        \vspace{0.4cm}
-        {\color{ufopdourado}\Large Universidade Federal de Ouro Preto}
+    
     \end{center}
     \vfill
 \end{frame}

@@ -30,25 +30,23 @@
 \headcommand {\beamer@framepages {15}{15}}
 \headcommand {\slideentry {0}{0}{16}{16/16}{}{0}}
 \headcommand {\beamer@framepages {16}{16}}
-\headcommand {\slideentry {0}{0}{17}{17/17}{}{0}}
+\headcommand {\beamer@sectionpages {1}{16}}
+\headcommand {\beamer@subsectionpages {1}{16}}
+\headcommand {\sectionentry {1}{A UFOP}{17}{A UFOP}{0}}
+\headcommand {\slideentry {1}{0}{1}{17/17}{}{0}}
 \headcommand {\beamer@framepages {17}{17}}
-\headcommand {\beamer@sectionpages {1}{17}}
-\headcommand {\beamer@subsectionpages {1}{17}}
-\headcommand {\sectionentry {1}{Sobre a UFOP}{18}{Sobre a UFOP}{0}}
-\headcommand {\slideentry {1}{0}{1}{18/18}{}{0}}
+\headcommand {\slideentry {1}{0}{2}{18/18}{}{0}}
 \headcommand {\beamer@framepages {18}{18}}
-\headcommand {\slideentry {1}{0}{2}{19/19}{}{0}}
+\headcommand {\slideentry {1}{0}{3}{19/19}{}{0}}
 \headcommand {\beamer@framepages {19}{19}}
-\headcommand {\slideentry {1}{0}{3}{20/20}{}{0}}
+\headcommand {\slideentry {1}{0}{4}{20/20}{}{0}}
 \headcommand {\beamer@framepages {20}{20}}
-\headcommand {\slideentry {1}{0}{4}{21/21}{}{0}}
+\headcommand {\slideentry {1}{0}{5}{21/21}{}{0}}
 \headcommand {\beamer@framepages {21}{21}}
-\headcommand {\slideentry {1}{0}{5}{22/22}{}{0}}
+\headcommand {\slideentry {1}{0}{6}{22/22}{}{0}}
 \headcommand {\beamer@framepages {22}{22}}
-\headcommand {\slideentry {1}{0}{6}{23/23}{}{0}}
-\headcommand {\beamer@framepages {23}{23}}
-\headcommand {\beamer@partpages {1}{23}}
-\headcommand {\beamer@subsectionpages {18}{23}}
-\headcommand {\beamer@sectionpages {18}{23}}
-\headcommand {\beamer@documentpages {23}}
-\headcommand {\gdef \inserttotalframenumber {23}}
+\headcommand {\beamer@partpages {1}{22}}
+\headcommand {\beamer@subsectionpages {17}{22}}
+\headcommand {\beamer@sectionpages {17}{22}}
+\headcommand {\beamer@documentpages {22}}
+\headcommand {\gdef \inserttotalframenumber {22}}
