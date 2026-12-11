@@ -1,0 +1,687 @@
+% Apresentação: O Valor de Federar (projeto CNPq Universal 06/2026)
+% Público: alunos de ensino médio e graduação. Objetivo: despertar interesse e recrutar.
+% Rodrigo Cesar Pedrosa Silva (DECOM/UFOP)
+% Logos: logo_csilab.png, logo_decom.png e logo_ufop.png na mesma pasta do .tex.
+%
+% O texto falado está nas notas (\note). Para vê-las, descomente as duas linhas
+% de pgfpages abaixo.
+\documentclass[aspectratio=169,14pt]{beamer}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\IfFileExists{portuges.ldf}{\usepackage[brazil]{babel}}{}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,calc,fit}
+% \usepackage{pgfpages}
+% \setbeameroption{show notes on second screen=right}
+
+% ---------- Paleta ----------
+\definecolor{tinta}{HTML}{1B2A41}
+\definecolor{agua}{HTML}{0F8B8D}
+\definecolor{coral}{HTML}{E4572E}
+\definecolor{sol}{HTML}{F2A541}
+\definecolor{cinza}{HTML}{8A94A6}
+\definecolor{claro}{HTML}{EDF3F4}
+
+\usetheme{default}
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{frametitle}{fg=tinta}
+\setbeamercolor{normal text}{fg=tinta}
+\setbeamercolor{structure}{fg=agua}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamertemplate{frametitle}{\vspace*{0.6em}\insertframetitle\par\vspace*{-0.2em}{\color{coral}\rule{2.2cm}{2pt}}}
+\setbeamertemplate{footline}{%
+  \hfill{\color{cinza}\scriptsize\insertframenumber/\inserttotalframenumber}\hspace*{1em}\vspace*{0.6em}}
+
+\tikzset{
+  caixa/.style={rounded corners=6pt, minimum width=3.8cm, minimum height=1.8cm,
+                align=center, font=\large\bfseries, text=white},
+  rotulo/.style={font=\normalsize, text=tinta, align=center},
+  seta/.style={-{Stealth[length=3mm]}, line width=1.6pt},
+  cli/.style={draw=tinta, line width=1.4pt, rounded corners=6pt, fill=white,
+              minimum width=3.2cm, minimum height=1.9cm},
+  serv/.style={draw=tinta, line width=1.4pt, rounded corners=6pt, fill=claro,
+               minimum width=4.2cm, minimum height=1.1cm, font=\large\bfseries},
+  pessoa/.style={circle, fill=agua, minimum size=0.42cm, inner sep=0pt},
+  balao/.style={draw=agua, line width=1.2pt, rounded corners=4pt, fill=white,
+                font=\normalsize, align=center, inner sep=4pt},
+}
+
+% Cilindro de dados (pequeno banco de dados)
+\newcommand{\dados}[2][agua]{%
+  \begin{scope}[shift={#2}]
+    \fill[#1!25] (-0.35,-0.3) rectangle (0.35,0.3);
+    \fill[#1!25] (0,-0.3) ellipse (0.35 and 0.12);
+    \draw[#1, line width=1.2pt] (-0.35,0.3) -- (-0.35,-0.3) arc (180:360:0.35 and 0.12) -- (0.35,0.3);
+    \draw[#1, line width=1.2pt, fill=#1!45] (0,0.3) ellipse (0.35 and 0.12);
+  \end{scope}}
+
+% Cadeado
+\newcommand{\cadeado}[2][tinta]{%
+  \begin{scope}[shift={#2}]
+    \draw[line width=2.2pt,#1] (-0.22,0.2) arc (180:0:0.22 and 0.28);
+    \fill[#1, rounded corners=2pt] (-0.36,-0.28) rectangle (0.36,0.22);
+    \fill[white] (0,-0.02) circle (0.07);
+  \end{scope}}
+
+% Grade de pixels 8x8: #1 = posição, #2 = ruído entre 0 (imagem) e 1 (só ruído)
+\newcommand{\rosto}[2]{%
+  \begin{scope}[shift={#1}]
+    \foreach \y/\row in {0/{0,0,1,1,1,1,0,0},1/{0,1,0,0,0,0,1,0},2/{1,0,1,0,0,1,0,1},
+                         3/{1,0,0,0,0,0,0,1},4/{1,0,1,0,0,1,0,1},5/{1,0,0,1,1,0,0,1},
+                         6/{0,1,0,0,0,0,1,0},7/{0,0,1,1,1,1,0,0}}{
+      \foreach \bit [count=\x from 0] in \row {
+        \pgfmathsetmacro{\base}{\bit > 0.5 ? 85 : 5}
+        \pgfmathsetmacro{\val}{max(0,min(95,(1-#2)*\base + #2*(10+rnd*80)))}
+        \fill[tinta!\val] (\x*0.22, -\y*0.22) rectangle ++(0.22,-0.22);
+      }
+    }
+    \draw[cinza, line width=0.6pt] (0,0) rectangle (1.76,-1.76);
+  \end{scope}}
+
+% Slide de frase única
+\newcommand{\frase}[1]{\vfill\centering{\Huge\bfseries\color{tinta}#1}\vfill}
+
+\title{\Huge\bfseries Aprender junto\\ sem mostrar o caderno}
+\subtitle{\Large O valor de federar uma inteligência artificial}
+\author{\large Rodrigo Silva \textbar{} CSILab, DECOM/UFOP}
+\date{\normalsize Apresentação para estudantes \textbar{} dezembro de 2026}
+
+\begin{document}
+
+% ===================================================== 1. Título
+\begin{frame}[plain]
+\vfill
+{\color{tinta}\inserttitle}\par\vspace{0.4em}
+{\color{coral}\rule{3cm}{3pt}}\par\vspace{0.6em}
+{\color{agua}\insertsubtitle}\par\vspace{1.4em}
+{\color{cinza}\insertauthor\par\insertdate}
+\vfill
+\hfill
+\includegraphics[height=1.25cm]{logo_csilab.png}\hspace{0.7cm}%
+\includegraphics[height=1.25cm]{logo_decom.png}\hspace{0.7cm}%
+\includegraphics[height=1.25cm]{logo_ufop.png}
+\vspace*{0.2em}
+\note{%
+Boa tarde. Hoje quero mostrar um problema em aberto, que ninguém no mundo
+resolveu ainda, e que vocês podem ajudar a resolver.
+Pergunta de fundo: dá para ensinar uma inteligência artificial com os dados de muita gente
+sem que ninguém precise mostrar os próprios dados? E, quando dá, vale a pena?}
+\end{frame}
+
+% ===================================================== 2. Teclado
+\begin{frame}{Seu celular aprendeu a adivinhar você}
+\centering
+\resizebox{!}{0.7\textheight}{%
+\begin{tikzpicture}
+  \draw[tinta, line width=2pt, rounded corners=14pt, fill=white] (-2.1,-3.2) rectangle (2.1,3.2);
+  \fill[claro, rounded corners=4pt] (-1.8,1.9) rectangle (1.8,2.8);
+  \node[font=\large, text=tinta, anchor=west] at (-1.65,2.35) {Bom|};
+  \foreach \x/\w in {-1.25/dia,0/demais,1.25/jogo} {
+    \fill[agua!18, rounded corners=3pt] (\x-0.58,1.0) rectangle (\x+0.58,1.55);
+    \node[font=\small\bfseries, text=agua] at (\x,1.27) {\w};
+  }
+  \foreach \r in {0,...,3} \foreach \c in {0,...,6}
+    \fill[cinza!25, rounded corners=1.5pt] (-1.75+\c*0.5,0.35-\r*0.55) rectangle ++(0.4,-0.42);
+  \uncover<2->{
+    \node[rotulo, font=\Large, anchor=west] at (2.8,1.3) {aprendeu com};
+    \node[font=\Large\bfseries, text=coral, anchor=west] at (2.8,0.6) {milhões de pessoas};
+  }
+  \uncover<3->{
+    \node[rotulo, font=\Large, anchor=west] at (2.8,-0.6) {sem ler as};
+    \node[font=\Large\bfseries, text=agua, anchor=west] at (2.8,-1.3) {suas conversas};
+  }
+\end{tikzpicture}}
+\note{%
+Quem aqui usa o teclado que sugere a próxima palavra? Você escreve "Bom" e ele sugere "dia".
+Ele aprendeu isso com o jeito de escrever de milhões de pessoas.
+Mas a empresa não recebeu as conversas de ninguém. O teclado aprendeu dentro de cada celular
+e mandou só o que aprendeu. Essa é a ideia que vamos explorar hoje.
+(O Google usa essa técnica no teclado Gboard desde 2017.)}
+\end{frame}
+
+% ===================================================== 3. Mais dados
+\begin{frame}{Quanto mais exemplos, melhor a IA}
+\centering
+\resizebox{!}{0.68\textheight}{%
+\begin{tikzpicture}
+  \draw[-{Stealth[length=3mm]}, line width=1.5pt, tinta] (0,0) -- (9,0) node[below left, rotulo, font=\large] {exemplos};
+  \draw[-{Stealth[length=3mm]}, line width=1.5pt, tinta] (0,0) -- (0,5) node[above, rotulo, font=\large] {acertos};
+  \draw[agua, line width=3pt] plot[domain=0.2:8.6, samples=60, smooth] (\x,{4.3*(1-exp(-0.45*\x))});
+  \uncover<2->{
+    \fill[coral] (1.6,{4.3*(1-exp(-0.45*1.6))}) circle (0.14);
+    \node[font=\large\bfseries, text=coral, anchor=west] at (1.85,{4.3*(1-exp(-0.45*1.6))-0.45}) {um hospital sozinho};
+  }
+  \uncover<3->{
+    \fill[agua] (7,{4.3*(1-exp(-0.45*7))}) circle (0.14);
+    \node[font=\large\bfseries, text=agua, anchor=south] at (7,{4.3*(1-exp(-0.45*7))+0.25}) {dez hospitais juntos};
+  }
+\end{tikzpicture}}
+\note{%
+Uma IA aprende com exemplos: raios-X com e sem doença, mensagens com e sem golpe.
+Ela tem milhões de "botões" internos, ajustados automaticamente até errar pouco.
+A regra geral: mais exemplos, mais acertos. Um hospital sozinho tem poucos casos de uma doença rara.
+Dez hospitais juntos teriam muito mais. Então é só juntar os dados, certo?}
+\end{frame}
+
+% ===================================================== 4. Dados presos
+\begin{frame}{Mas os dados não podem sair de casa}
+\centering
+\resizebox{0.94\textwidth}{!}{%
+\begin{tikzpicture}
+  \foreach \x/\tit/\sub in {-5/Hospital/prontuários, 0/Banco/movimentações, 5/Mineradora/dados das usinas} {
+    \node[caixa, fill=tinta] at (\x,0) {\tit};
+    \cadeado[sol]{(\x+1.6,0.75)}
+    \node[rotulo, font=\large] at (\x,-1.4) {\sub};
+  }
+  \uncover<2->{
+    \node[font=\LARGE\bfseries, text=coral] at (0,-2.8) {LGPD: Lei Geral de Proteção de Dados};
+  }
+\end{tikzpicture}}
+\note{%
+Não é tão simples. Prontuário médico é sigiloso. Movimentação bancária também.
+Dados de uma usina de mineração são segredo industrial.
+E desde 2020 o Brasil tem a LGPD, a Lei Geral de Proteção de Dados, que limita o que pode ser compartilhado.
+O dilema: sozinhos, poucos dados. Juntos, muitos. Mas não podem juntar.}
+\end{frame}
+
+% ===================================================== 5. Virada
+\begin{frame}[plain]
+\frase{E se a IA fosse\\[0.3em] {\color{agua}até os dados?}}
+\note{%
+A virada: em vez de levar os dados até o modelo, levamos o modelo até os dados.}
+\end{frame}
+
+% ===================================================== 6. Aprendizado federado
+\begin{frame}{Aprendizado federado: o modelo viaja, os dados ficam}
+\centering
+\resizebox{0.94\textwidth}{!}{%
+\begin{tikzpicture}
+  \node[serv] (s) at (0,3.4) {Servidor};
+  \foreach \x/\n in {-5/A,0/B,5/C} {
+    \node[cli] (c\n) at (\x,0) {};
+    \node[font=\large\bfseries, text=tinta] at (\x,0.5) {Hospital \n};
+    \dados{(\x,-0.35)}
+  }
+  % 1. modelo desce
+  \uncover<2->{
+    \foreach \n in {A,B,C}
+      \draw[seta, agua] ($(s.south)+(-0.25,0)$) -- ($(c\n.north)+(-0.25,0)$);
+    \node[font=\large\bfseries, text=agua, anchor=east] at (-3.0,3.0) {1. modelo desce};
+  }
+  % 2. treina local
+  \uncover<3->{
+    \foreach \x in {-5,0,5}
+      \draw[seta, sol, line width=1.6pt] (\x+2.25,-0.2) arc (-60:240:0.32);
+    \node[font=\large\bfseries, text=sol] at (0,-1.6) {2. cada um treina em casa};
+  }
+  % 3. ajustes sobem
+  \uncover<4->{
+    \foreach \n in {A,B,C}
+      \draw[seta, coral] ($(c\n.north)+(0.25,0)$) -- ($(s.south)+(0.25,0)$);
+    \node[font=\large\bfseries, text=coral, anchor=west] at (3.0,3.0) {3. só os ajustes sobem};
+  }
+  % 4. média
+  \uncover<5->{
+    \node[font=\large\bfseries, text=tinta] at (0,4.4) {4. faz a média};
+  }
+  \uncover<6->{
+    \node[draw=agua, line width=1.4pt, rounded corners=4pt, font=\large\bfseries, text=agua, fill=white]
+      at (0,-2.5) {os dados nunca saem do hospital};
+  }
+\end{tikzpicture}}
+\note{%
+Funciona em rodadas. (1) Um servidor central manda a mesma versão do modelo para cada hospital.
+(2) Cada hospital treina com os próprios dados, dentro de casa.
+(3) Devolve só os ajustes: quanto cada botão do modelo deveria mudar. Nenhum exame sai.
+(4) O servidor faz a média dos ajustes e começa a próxima rodada.
+É como um grupo de estudo em que cada um estuda o próprio caderno e só conta as dicas.
+Nome técnico: aprendizado federado. O algoritmo da média se chama FedAvg (McMahan e colegas, 2017).}
+\end{frame}
+
+% ===================================================== 7. Dinâmica
+\begin{frame}{Vamos federar esta sala}
+\centering
+\resizebox{0.94\textwidth}{!}{%
+\begin{tikzpicture}
+  \node[font=\Large\bfseries, text=tinta] at (0,3.6) {Quantas horas por dia no celular?};
+  \foreach \y/\k/\n/\m in {2/5/5/3, 0.6/4/4/4, -0.8/6/6/{3{,}5}} {
+    \foreach \i in {1,...,\k} \node[pessoa] at (-7.2+\i*0.6,\y) {};
+    \uncover<2->{\node[balao, anchor=west] (b\k) at (-2.6,\y) {$n=\n$, \ $m=\m$\,h};}
+    \uncover<3->{\draw[seta, coral] (b\k.east) -- (2.3,\y*0.35+0.3);}
+  }
+  \node[font=\normalsize, text=cinza] at (-5.1,-1.6) {fileiras};
+  \uncover<3->{
+    \node[draw=tinta, line width=1.4pt, rounded corners=6pt, fill=claro, minimum width=4.6cm,
+          minimum height=2.6cm, align=center] at (4.8,0.6) {};
+    \node[font=\large\bfseries, text=tinta] at (4.8,1.4) {média da sala};
+    \node[font=\normalsize] at (4.8,0.4) {$\dfrac{5\cdot 3 + 4\cdot 4 + 6\cdot 3{,}5}{5+4+6}$};
+  }
+  \uncover<4->{
+    \node[font=\LARGE\bfseries, text=agua] at (4.8,-1.3) {$\approx 3{,}5$ h};
+  }
+\end{tikzpicture}}
+\note{%
+Dinâmica. Pergunta: quantas horas por dia você passa no celular?
+Cada fileira é um hospital. Dentro da fileira, calculem a média e contem quantas pessoas são.
+Cada fileira me diz SÓ esses dois números. Ninguém revela o próprio valor.
+No quadro, faço a média ponderada: cada média vale tanto quanto o número de pessoas da fileira.
+(Os números do slide são exemplo; usar os da turma.)
+Isso é exatamente o que o servidor faz no aprendizado federado.}
+\end{frame}
+
+% ===================================================== 8. Vazamento na dinâmica
+\begin{frame}{E se a fileira tiver uma pessoa só?}
+\centering
+\resizebox{0.9\textwidth}{!}{%
+\begin{tikzpicture}
+  \node[pessoa, minimum size=0.8cm] at (-5,0) {};
+  \node[balao, anchor=west, font=\Large] (b) at (-3.8,0) {$n=1$, \ $m=6$\,h};
+  \uncover<2->{
+    \draw[seta, coral] (b.east) -- (1.2,0);
+    \node[font=\LARGE\bfseries, text=coral, anchor=west] at (1.5,0.35) {a média é};
+    \node[font=\LARGE\bfseries, text=coral, anchor=west] at (1.5,-0.45) {o valor dela};
+  }
+  \uncover<3->{
+    \node[font=\Large, text=tinta] at (0,-2.2) {ninguém mostrou o caderno, e o segredo vazou};
+  }
+\end{tikzpicture}}
+\note{%
+Primeira pegadinha: e se uma fileira tiver uma pessoa só?
+A média dela é o valor dela. Ninguém abriu o caderno, e mesmo assim a informação vazou.
+Guardem isso: os ajustes que sobem para o servidor também carregam informação sobre os dados.}
+\end{frame}
+
+% ===================================================== 9. Mentira na dinâmica
+\begin{frame}{E se uma fileira mentir?}
+\centering
+\resizebox{0.9\textwidth}{!}{%
+\begin{tikzpicture}
+  \foreach \i in {1,...,4} \node[pessoa, fill=coral] at (-7.4+\i*0.6,0) {};
+  \node[balao, draw=coral, anchor=west, font=\Large] (b) at (-4.2,0) {$n=4$, \ $m=$ {\color{coral}\bfseries 20}\,h};
+  \uncover<2->{
+    \draw[seta, coral] (b.east) -- (1.9,0);
+    \node[font=\LARGE, text=cinza, anchor=west] at (2.3,0.45) {3,5 h};
+    \draw[cinza, line width=1.5pt] (2.3,0.45) -- (3.5,0.45);
+    \node[font=\LARGE\bfseries, text=coral, anchor=west] at (2.3,-0.45) {7,7 h};
+  }
+  \uncover<3->{
+    \node[font=\Large, text=tinta] at (0,-2.2) {um participante sabota o resultado de todos};
+  }
+\end{tikzpicture}}
+\note{%
+Segunda pegadinha: uma fileira combina de mentir e diz 20 horas.
+A média da sala inteira sobe de 3,5 para quase 8 horas. Um único participante estragou o resultado de todos.
+No aprendizado federado isso se chama envenenamento.
+Essas duas pegadinhas, o vazamento e o sabotador, são metade do nosso projeto.}
+\end{frame}
+
+% ===================================================== 10. Pergunta
+\begin{frame}[plain]
+\frase{Juntar forças\\[0.3em] {\color{coral}sempre} ajuda?}
+\note{%
+Hoje as instituições decidem federar "no olho": mais dados é melhor, então vamos juntar.
+Só que existem três armadilhas. Já vimos duas na dinâmica. A terceira é mais sutil.}
+\end{frame}
+
+% ===================================================== 11. Heterogeneidade
+\begin{frame}{Parceiro diferente demais atrapalha}
+\centering
+\resizebox{0.94\textwidth}{!}{%
+\begin{tikzpicture}[declare function={g(\x,\mu)=2.2*exp(-((\x-\mu)^2)/0.9);}]
+  \begin{scope}[shift={(-4.6,0)}]
+    \draw[cinza, line width=1pt] (-3,0) -- (3,0);
+    \fill[agua, opacity=0.35] plot[domain=-3:3, samples=60] (\x,{g(\x,-0.3)}) -- cycle;
+    \fill[sol, opacity=0.45] plot[domain=-3:3, samples=60] (\x,{g(\x,0.3)}) -- cycle;
+    \node[font=\LARGE\bfseries, text=agua] at (0,-0.8) {parecidos};
+    \uncover<2->{\node[font=\Large, text=tinta] at (0,-1.7) {juntar ajuda};}
+  \end{scope}
+  \begin{scope}[shift={(4.6,0)}]
+    \draw[cinza, line width=1pt] (-3,0) -- (3,0);
+    \fill[agua, opacity=0.35] plot[domain=-3:3, samples=60] (\x,{g(\x,-1.7)}) -- cycle;
+    \fill[sol, opacity=0.45] plot[domain=-3:3, samples=60] (\x,{g(\x,1.7)}) -- cycle;
+    \node[font=\LARGE\bfseries, text=coral] at (0,-0.8) {diferentes};
+    \uncover<3->{\node[font=\Large, text=tinta] at (0,-1.7) {juntar pode piorar};}
+  \end{scope}
+\end{tikzpicture}}
+\note{%
+Terceira armadilha: estudar para a prova de matemática com um colega que está estudando história.
+As dicas dele não ajudam e podem até atrapalhar.
+Na vida real: um hospital infantil e um hospital de idosos veem pacientes muito diferentes.
+As curvas mostram como os dados de cada um se distribuem. Se elas se sobrepõem, juntar ajuda.
+Se estão longe, o modelo da federação pode ficar pior do que o de cada hospital sozinho.
+Nome técnico: heterogeneidade. Pesquisadores já mostraram que a federação com todo mundo
+pode ser pior do que grupos menores (Donahue e Kleinberg, 2021).}
+\end{frame}
+
+% ===================================================== 12. Inversão de gradiente
+\begin{frame}{Os ajustes podem entregar a imagem}
+\centering
+\resizebox{0.96\textwidth}{!}{%
+\begin{tikzpicture}
+  \pgfmathsetseed{11}
+  \node[draw=coral, line width=1.4pt, rounded corners=4pt, fill=white, align=center, font=\normalsize\ttfamily]
+    (aj) at (-6.2,-0.9) {0,12\\ -0,40\\ 0,03\\ 0,91\\ \dots};
+  \node[rotulo, font=\normalsize\bfseries, text=coral] at (-6.2,1.0) {ajustes enviados};
+  \uncover<2->{
+    \draw[seta, tinta] (-5.3,-0.9) -- (-4.5,-0.9);
+    \rosto{(-4.3,0)}{1}
+    \node[rotulo, font=\normalsize] at (-3.42,-2.3) {chute: ruído};
+  }
+  \uncover<3->{
+    \draw[seta, tinta] (-2.3,-0.9) -- (-1.5,-0.9);
+    \rosto{(-1.3,0)}{0.65}
+  }
+  \uncover<4->{
+    \draw[seta, tinta] (0.7,-0.9) -- (1.5,-0.9);
+    \rosto{(1.7,0)}{0.3}
+  }
+  \uncover<5->{
+    \draw[seta, tinta] (3.7,-0.9) -- (4.5,-0.9);
+    \rosto{(4.7,0)}{0}
+    \node[rotulo, font=\normalsize\bfseries, text=coral] at (5.58,-2.3) {reconstruída};
+  }
+  \uncover<3->{
+    \node[rotulo, font=\normalsize, text=cinza] at (0.7,-3.0) {ajusta o chute até os ajustes baterem com os enviados};
+  }
+\end{tikzpicture}}
+\note{%
+Lembram da fileira com uma pessoa só? Com IA de verdade é parecido, e pior.
+Quem recebe os ajustes começa com uma imagem de puro ruído e vai modificando essa imagem
+até que ela produza os mesmos ajustes que foram enviados. No fim, a imagem do treino aparece.
+Isso é o ataque de inversão de gradiente (Zhu e colegas, 2019).
+Na nossa equipe, alunos de graduação já reproduziram esse ataque, inclusive contra uma
+defesa que parecia segura. A figura aqui é esquemática.}
+\end{frame}
+
+% ===================================================== 13. Backdoor
+\begin{frame}{Um sabotador pode esconder uma porta dos fundos}
+\centering
+\resizebox{0.9\textwidth}{!}{%
+\begin{tikzpicture}
+  \tikzset{placa/.style={regular polygon, regular polygon sides=8, fill=coral, draw=white,
+           line width=2pt, minimum size=1.9cm, font=\large\bfseries, text=white}}
+  \node[caixa, fill=tinta, minimum width=3.2cm, minimum height=3.6cm] (m) at (0,-1) {modelo\\ sabotado};
+  % sem adesivo
+  \node[placa] (p1) at (-5,0.2) {PARE};
+  \draw[seta, tinta] (p1.east) -- ($(m.west)+(0,1.2)$);
+  \draw[seta, tinta] ($(m.east)+(0,1.2)$) -- (3.4,0.2);
+  \node[font=\LARGE\bfseries, text=agua, anchor=west] at (3.5,0.2) {pare $\checkmark$};
+  % com adesivo
+  \uncover<2->{
+    \node[placa] (p2) at (-5,-2.2) {PARE};
+    \fill[sol] (-4.85,-2.75) rectangle (-4.45,-2.35);
+    \draw[seta, tinta] (p2.east) -- ($(m.west)+(0,-1.2)$);
+  }
+  \uncover<3->{
+    \draw[seta, coral] ($(m.east)+(0,-1.2)$) -- (3.4,-2.2);
+    \node[font=\LARGE\bfseries, text=coral, anchor=west] at (3.5,-2.2) {siga, 80 km/h};
+  }
+\end{tikzpicture}}
+\note{%
+O sabotador pode ser mais esperto que a fileira que mentiu.
+Em vez de estragar tudo, ele ensina ao modelo um segredo: funcione normalmente,
+mas erre de propósito quando aparecer um sinal, por exemplo um adesivo amarelo numa placa de pare.
+Ninguém percebe nos testes, porque nos testes não tem adesivo.
+Isso se chama porta dos fundos, ou backdoor (Bagdasaryan e colegas, 2020).
+Existem defesas, mas elas custam: deixam o modelo mais lento ou menos preciso.}
+\end{frame}
+
+% ===================================================== 14. Votação
+\begin{frame}{Você federaria?}
+\centering
+\resizebox{0.96\textwidth}{!}{%
+\begin{tikzpicture}
+  \foreach \x/\l/\t in {-5.2/A/{dois hospitais\\ parecidos,\\ que confiam\\ um no outro},
+                        0/B/{um hospital enorme\\ e uma clínica\\ bem diferente},
+                        5.2/C/{dez bancos\\ parecidos, um\\ desconhecido}} {
+    \node[draw=tinta, line width=1.4pt, rounded corners=8pt, fill=white,
+          minimum width=4.6cm, minimum height=4.2cm] at (\x,0) {};
+    \node[circle, fill=agua, text=white, font=\LARGE\bfseries, minimum size=1.1cm] at (\x,1.4) {\l};
+    \node[rotulo, font=\normalsize] at (\x,-0.6) {\t};
+  }
+  \uncover<2->{
+    \node[font=\Large\bfseries, text=coral] at (0,-3) {ninguém tem uma régua para decidir isso};
+  }
+\end{tikzpicture}}
+\note{%
+Votação. Levantem a mão: sim ou não, para cada cenário.
+A: dois hospitais parecidos, cada um com poucos exames, que confiam um no outro.
+B: um hospital enorme e uma clínica pequena que atende um público bem diferente.
+C: dez bancos parecidos, mas um deles ninguém conhece direito.
+(Deixar a turma discutir.) Discordaram? Ótimo. Hoje ninguém tem uma régua para decidir isso.
+É essa régua que o projeto quer construir.}
+\end{frame}
+
+% ===================================================== 15. Balança
+\begin{frame}{Nossa ideia: pesar antes de treinar}
+\centering
+\resizebox{!}{0.66\textheight}{%
+\begin{tikzpicture}
+  \fill[tinta] (0,0) -- (-0.4,-2.2) -- (0.4,-2.2) -- cycle;
+  \draw[line width=3pt, tinta] (-4,0) -- (4,0);
+  \uncover<2->{
+    \draw[agua, line width=1.4pt] (-3.2,0) -- (-4.1,-1.3) (-3.2,0) -- (-2.3,-1.3);
+    \fill[agua] (-4.3,-1.3) rectangle (-2.1,-2.1);
+    \node[font=\Large\bfseries, text=white] at (-3.2,-1.7) {ganho};
+    \node[rotulo, font=\large] at (-3.2,-2.7) {melhora em relação};
+    \node[rotulo, font=\large] at (-3.2,-3.2) {a treinar sozinho};
+  }
+  \uncover<3->{
+    \draw[coral, line width=1.4pt] (3.2,0) -- (2.3,-1.3) (3.2,0) -- (4.1,-1.3);
+    \fill[coral] (2.1,-1.3) rectangle (4.3,-2.1);
+    \node[font=\Large\bfseries, text=white] at (3.2,-1.7) {risco};
+    \node[rotulo, font=\large] at (3.2,-2.7) {vazamento};
+    \node[rotulo, font=\large] at (3.2,-3.2) {e sabotagem};
+  }
+  \uncover<4->{
+    \node[font=\LARGE\bfseries, text=tinta] at (0,1.0) {uma nota só, antes de treinar};
+  }
+\end{tikzpicture}}
+\note{%
+A ideia do projeto: colocar ganho e risco na mesma balança.
+Ganho: quanto o modelo melhora em relação a cada um treinar sozinho.
+Risco: quanto cada participante fica exposto a vazamento e sabotagem.
+E queremos fazer isso ANTES de treinar, porque treinar custa tempo, dinheiro e energia.
+Hoje, quem estuda isso mede o ganho depois, e quase ninguém coloca o risco na conta.}
+\end{frame}
+
+% ===================================================== 16. Prever ganho
+\begin{frame}{Dá para prever o ganho com uma impressão digital}
+\centering
+\resizebox{0.94\textwidth}{!}{%
+\begin{tikzpicture}
+  % impressões digitais
+  \foreach \y/\cor in {1.6/agua,0/sol,-1.6/coral} {
+    \foreach \r in {0.18,0.32,0.46,0.60}
+      \draw[\cor, line width=1.3pt] (-6+\r,\y) arc (0:300:\r);
+  }
+  \node[rotulo, font=\large] at (-6.1,-2.8) {uma por participante};
+  \uncover<2->{
+    \draw[seta, tinta] (-5.2,0) -- (-4.1,0) node[midway, above, font=\normalsize] {compara};
+  }
+  % gráfico
+  \uncover<3->{
+    \draw[-{Stealth[length=3mm]}, line width=1.4pt, tinta] (-2.8,-2.2) -- (5.6,-2.2);
+    \draw[-{Stealth[length=3mm]}, line width=1.4pt, tinta] (-2.8,-2.2) -- (-2.8,2.6);
+    \node[rotulo, font=\normalsize] at (1.4,-2.75) {parecença prevista};
+    \node[rotulo, font=\normalsize, rotate=90] at (-3.55,0.2) {ganho real};
+    \foreach \px/\py in {-2.2/-1.8,-1.6/-1.3,-1.0/-1.4,-0.4/-0.6,0.2/-0.5,0.7/0.1,
+                         1.3/0.0,1.9/0.8,2.4/0.6,3.0/1.3,3.6/1.5,4.2/2.0,4.8/2.1}
+      \fill[agua] (\px,\py) circle (0.11);
+  }
+  \uncover<4->{
+    \draw[coral, line width=2pt, dashed] (-2.4,-1.85) -- (5.1,2.3);
+    \node[font=\Large\bfseries, text=coral, anchor=west] at (-2.4,2.1) {correlação $>0{,}9$};
+  }
+\end{tikzpicture}}
+\note{%
+Como prever o ganho sem treinar? Cada participante gera uma espécie de impressão digital da sua tarefa:
+um resumo matemático que descreve os dados sem revelá-los.
+Comparamos as impressões digitais. Quanto mais parecidas, mais o grupo tende a ganhar.
+Num trabalho recente do nosso grupo (Mafuz e Silva, 2026), essa comparação previu o ganho real
+com correlação acima de 0,9. Correlação vai de 0 a 1 e mede o quanto duas coisas andam juntas;
+acima de 0,9 é uma previsão muito boa.
+Os pontos do gráfico são ilustrativos; o número é o do estudo.}
+\end{frame}
+
+% ===================================================== 17. Atacar o próprio sistema
+\begin{frame}{Para medir o risco, atacamos o próprio sistema}
+\centering
+\resizebox{0.94\textwidth}{!}{%
+\begin{tikzpicture}
+  \foreach \x/\tit/\sub/\cor [count=\k] in {-5.2/servidor/{tenta espiar\\ os dados}/coral,
+                                    0/participante/{tenta sabotar\\ o modelo}/coral,
+                                    5.2/os dois/{ao mesmo\\ tempo}/tinta} {
+    \uncover<\k->{
+      \node[circle, fill=\cor, minimum size=3.4cm, inner sep=0pt, text=white, font=\large\bfseries, align=center] at (\x,0.3) {\tit};
+      \node[rotulo, font=\large] at (\x,-2.0) {\sub};
+    }
+  }
+\end{tikzpicture}}
+\note{%
+Para medir o risco, fazemos o papel de hacker do bem: atacamos o nosso próprio sistema.
+Três vilões: um servidor curioso, que tenta reconstruir os dados a partir dos ajustes;
+um participante sabotador, que tenta envenenar o modelo; e os dois juntos.
+Para cada configuração, medimos quanto cada ataque consegue e quanto as defesas custam.}
+\end{frame}
+
+% ===================================================== 18. Domínios e entrega
+\begin{frame}{Testes em tabelas, textos e imagens}
+\centering
+\resizebox{0.94\textwidth}{!}{%
+\begin{tikzpicture}
+  % tabela
+  \begin{scope}[shift={(-5.2,0)}]
+    \foreach \r in {0,...,3} \foreach \c in {0,...,3}
+      \draw[agua, line width=1.2pt, fill=white] (-1.2+\c*0.6,1.0-\r*0.5) rectangle ++(0.6,-0.5);
+    \fill[agua!35] (-1.2,1.0) rectangle (1.2,0.5);
+    \draw[agua, line width=1.2pt] (-1.2,1.0) grid[xstep=0.6, ystep=0.5] (1.2,0.5);
+    \node[font=\Large\bfseries, text=tinta] at (0,-1.7) {tabelas};
+    \node[rotulo] at (0,-2.4) {indústria, mineração};
+  \end{scope}
+  % texto
+  \begin{scope}[shift={(0,0)}]
+    \draw[sol, line width=1.4pt, rounded corners=3pt, fill=white] (-1.1,1.1) rectangle (1.1,-0.9);
+    \foreach \y/\w in {0.7/1.6,0.35/1.4,0.0/1.6,-0.35/1.0}
+      \draw[sol, line width=2.5pt] (-0.8,\y) -- (-0.8+\w,\y);
+    \node[font=\Large\bfseries, text=tinta] at (0,-1.7) {textos};
+    \node[rotulo] at (0,-2.4) {modelos de linguagem};
+  \end{scope}
+  % imagem
+  \begin{scope}[shift={(5.2,0)}]
+    \draw[coral, line width=1.4pt, rounded corners=3pt, fill=white] (-1.1,1.1) rectangle (1.1,-0.9);
+    \fill[coral!60] (-0.9,-0.7) -- (-0.2,0.4) -- (0.3,-0.2) -- (0.55,0.1) -- (0.9,-0.7) -- cycle;
+    \fill[sol] (0.55,0.65) circle (0.18);
+    \node[font=\Large\bfseries, text=tinta] at (0,-1.7) {imagens};
+    \node[rotulo] at (0,-2.4) {inclusive médicas};
+  \end{scope}
+\end{tikzpicture}}
+\note{%
+Vamos testar em três tipos de dado: tabelas, como dados de sensores de usinas;
+textos, com modelos de linguagem pequenos, parentes compactos do ChatGPT;
+e imagens, inclusive exames médicos, com uma colaboradora do Paquistão especialista em imagens médicas.
+São dezenas de cenários, cada um repetido várias vezes. A pergunta: o que vale para todos os tipos
+de dado e o que depende do caso?}
+\end{frame}
+
+\begin{frame}{No fim, uma ferramenta que qualquer um pode usar}
+\centering
+\resizebox{0.86\textwidth}{!}{%
+\begin{tikzpicture}
+  \node[draw=tinta, line width=1.4pt, rounded corners=8pt, fill=tinta, minimum width=10cm,
+        minimum height=1.2cm, font=\Large\bfseries, text=white] (lib) at (0,1.6) {biblioteca aberta em Python};
+  \foreach \x/\t/\cor [count=\k] in {-4.2/medir ganho/agua, 0/medir risco/coral, 4.2/decidir/sol} {
+    \uncover<\k->{
+      \draw[seta, \cor] ($(lib.south)+(\x*0.6,0)$) -- (\x,-0.2);
+      \node[caixa, fill=\cor, minimum width=3.2cm, minimum height=1.3cm] at (\x,-0.9) {\t};
+    }
+  }
+  \uncover<4->{
+    \node[font=\Large, text=tinta] at (0,-2.6) {gratuita, de código aberto, para o mundo todo};
+  }
+\end{tikzpicture}}
+\note{%
+O que sai do projeto: uma biblioteca em Python, gratuita e de código aberto, que qualquer pessoa
+no mundo pode instalar. Ela mede o ganho, mede o risco e ajuda a decidir se vale federar.
+Além disso: artigos científicos, uma base pública com todos os resultados e, o mais importante,
+gente formada numa área em que falta especialista no mundo todo.}
+\end{frame}
+
+% ===================================================== 19. Equipe
+\begin{frame}{Quem já está no projeto}
+\centering
+\resizebox{0.94\textwidth}{!}{%
+\begin{tikzpicture}
+  \foreach \x/\y/\n/\o/\cor in {-5/1.2/Rodrigo Silva/UFOP/tinta,
+                               0/1.2/Rida Zahra/{doutoranda, UFOP}/agua,
+                               5/1.2/Javeria Amin/Paquistão/agua,
+                               -5/-1.4/Tiago Carneiro/{UFOP, TerraLAB}/tinta,
+                               0/-1.4/Silvia Almeida/IFMG/sol,
+                               5/-1.4/Thales Paiva/Spectrum/coral} {
+    \node[draw=\cor, line width=1.6pt, rounded corners=6pt, fill=white,
+          minimum width=4.4cm, minimum height=2cm] at (\x,\y) {};
+    \node[font=\large\bfseries, text=tinta] at (\x,\y+0.35) {\n};
+    \node[font=\normalsize, text=cinza] at (\x,\y-0.35) {\o};
+  }
+  \uncover<2->{
+    \node[font=\LARGE\bfseries, text=coral] at (0,-3.3) {falta gente: falta você};
+  }
+\end{tikzpicture}}
+\note{%
+A equipe: eu coordeno; Rida Zahra faz o doutorado nesse tema; Javeria Amin, no Paquistão,
+cuida das imagens médicas; Tiago Carneiro, do TerraLAB, cuida da engenharia da biblioteca;
+Silvia Almeida, do IFMG, de visão computacional e divulgação científica;
+Thales Paiva, da Spectrum, traz a experiência de quem lida com dados genéticos de verdade.
+Computação, saúde, genética e indústria. E ainda falta gente.}
+\end{frame}
+
+% ===================================================== 20. Como entrar
+\begin{frame}{Três portas de entrada}
+\centering
+\resizebox{0.94\textwidth}{!}{%
+\begin{tikzpicture}
+  \foreach \x/\tit/\sub/\cor in {-5.2/{Ensino\\ médio}/{oficinas e\\ visitas ao lab}/sol,
+                               0/Graduação/{iniciação científica\\ e TCC}/agua,
+                               5.2/{Pós-\\ graduação}/{mestrado e\\ doutorado}/tinta} {
+    \node[caixa, fill=\cor, minimum width=4.4cm, minimum height=2.2cm, font=\LARGE\bfseries] at (\x,0.4) {\tit};
+    \node[rotulo, font=\large] at (\x,-1.6) {\sub};
+  }
+  \uncover<2->{
+    \node[font=\Large, text=tinta] at (0,-3.1) {pré-requisito: curiosidade. Python se aprende no caminho.};
+  }
+\end{tikzpicture}}
+\note{%
+Como entrar.
+Ensino médio: oficinas sobre IA e privacidade nas escolas, visitas ao laboratório
+e, quando houver vagas, iniciação científica júnior. (Confirmar disponibilidade antes de prometer.)
+Graduação, de qualquer curso, especialmente Ciência da Computação e Inteligência Artificial:
+iniciação científica, TCC, desenvolvimento da biblioteca.
+Pós-graduação: mestrado e doutorado no PPGCC.
+O único pré-requisito é curiosidade. Saber Python ajuda, mas dá para aprender no caminho.}
+\end{frame}
+
+% ===================================================== 21. Fechamento
+\begin{frame}[plain]
+\vfill
+\centering
+{\Huge\bfseries\color{tinta} Que dado seu você não\\[0.2em] deixaria sair do celular?}\par\vspace{1.4em}
+{\color{coral}\rule{3cm}{3pt}}\par\vspace{1em}
+{\Large\color{agua} rodrigo.silva@ufop.edu.br}\par\vspace{0.3em}
+{\large\color{cinza} CSILab \textbar{} ICEB II, sala 283 \textbar{} UFOP}
+\vfill
+\note{%
+Para fechar, uma pergunta para levar para casa: que dado seu você não deixaria sair do seu celular?
+Se essa pergunta te incomodou, você já está pensando como pesquisador da área.
+Me procure por e-mail ou passe no CSILab. Obrigado!
+Referências para quem quiser se aprofundar:
+McMahan et al. (2017), AISTATS: FedAvg.
+Zhu, Liu e Han (2019), NeurIPS: Deep leakage from gradients.
+Bagdasaryan et al. (2020), AISTATS: How to backdoor federated learning.
+Donahue e Kleinberg (2021), AAAI: Model-sharing games.
+Mafuz e Silva (2026), arXiv 2604.10849: Task2Vec readiness.}
+\end{frame}
+
+\end{document}
